@@ -1,0 +1,182 @@
+[
+  {
+    "file": "assets/v10/glass-child-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/glass-child-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/glass-child-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/memory-stag-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/memory-stag-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/memory-stag-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/moss-conductor-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/moss-conductor-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/moss-conductor-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-bell-eater-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-bell-eater-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-bell-eater-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-hollow-ticket-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-hollow-ticket-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-hollow-ticket-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-last-arrival-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-last-arrival-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-last-arrival-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-limner-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-limner-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-limner-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-night-porter-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-night-porter-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-night-porter-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-red-widow-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-red-widow-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-red-widow-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-unwritten-portrait.png",
+    "width": 256,
+    "height": 384,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-unwritten-sheet-compact.png",
+    "width": 256,
+    "height": 288,
+    "mode": "RGBA"
+  },
+  {
+    "file": "assets/v10/the-unwritten-sheet.png",
+    "width": 512,
+    "height": 576,
+    "mode": "RGBA"
+  }
+]

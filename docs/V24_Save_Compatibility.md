@@ -1,0 +1,5 @@
+# V24 — Save compatibility and recovery
+
+Use the same localhost origin and browser profile as prior versions. Export existing important JSON backup files before upgrading. Preserve all three campaign slots and separate V23 lifetime profile. No save-schema version bump; new optional ending position and timing fields are stored within progress23. Old ending runs without position use their station index. New arrival renderer uses a scene proxy; campaign location is not modified. Existing chapter replay and checkpoint branch isolation remain.
+
+The previous valid lifetime profile is now stored in a local backup key before replacing primary. If primary JSON is invalid/missing, the previous valid record can be recovered. This is not atomic transaction protection across IndexedDB and LocalStorage and may restore an older profile. Existing JSON backup remains important. Real browser persistence and cross-version restoration on actual devices are unverified; automated save-envelope and prior migration tests pass.

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "identity-1",
+    "caseId": "identity",
+    "source": "ticket",
+    "name": "Torn ticket",
+    "kind": "document",
+    "text": "Seat 13 is printed beside passenger number 07; the destination was erased.",
+    "midnight": false
+  },
+  {
+    "id": "identity-2",
+    "caseId": "identity",
+    "source": "manifest",
+    "name": "Passenger manifest",
+    "kind": "document",
+    "text": "Seven names appear, but the final two have been covered in ink.",
+    "midnight": false
+  },
+  {
+    "id": "identity-3",
+    "caseId": "identity",
+    "source": "missing",
+    "name": "Empty seat",
+    "kind": "photo",
+    "text": "Rowan’s seat is empty after the midnight change.",
+    "midnight": false
+  },
+  {
+    "id": "identity-4",
+    "caseId": "identity",
+    "source": "receiver",
+    "name": "Forbidden transmission",
+    "kind": "audio",
+    "text": "Passenger 07 boarded before the train existed.",
+    "midnight": false
+  },
+  {
+    "id": "identity-5",
+    "caseId": "identity",
+    "source": "archive1",
+    "name": "Carbon copy",
+    "kind": "document",
+    "text": "A separate registration sheet assigns 07 to a blank identity.",
+    "midnight": false
+  },
+  {
+    "id": "identity-6",
+    "caseId": "identity",
+    "source": "archive1",
+    "name": "Registration stamp",
+    "kind": "belonging",
+    "text": "The stamp is dated one day before the service opened.",
+    "midnight": false
+  },
+  {
+    "id": "identity-7",
+    "caseId": "identity",
+    "source": "archive1",
+    "name": "Clerk’s statement",
+    "kind": "testimony",
+    "text": "The clerk insists every numbered ticket belongs to a named passenger.",
+    "midnight": false
+  },
+  {
+    "id": "identity-8",
+    "caseId": "identity",
+    "source": "archive1",
+    "name": "Black seal",
+    "kind": "supernatural",
+    "text": "The seal displays a second number only after midnight.",
+    "midnight": true
+  },
+  {
+    "id": "identity-9",
+    "caseId": "identity",
+    "source": "archive1",
+    "name": "Duplicate seat plan",
+    "kind": "photo",
+    "text": "Seat 13 appears twice on a carbon seating plan.",
+    "midnight": false
+  },
+  {
+    "id": "minute-1",
+    "caseId": "minute",
+    "source": "timetable",
+    "name": "Service timetable",
+    "kind": "document",
+    "text": "Departure 23:57, arrival 00:03. The printed interval is six minutes.",
+    "midnight": false
+  },
+  {
+    "id": "minute-2",
+    "caseId": "minute",
+    "source": "prof",
+    "name": "Vale’s watch statement",
+    "kind": "testimony",
+    "text": "Vale says his watch stopped at 23:57.",
+    "midnight": false
+  },
+  {
+    "id": "minute-3",
+    "caseId": "minute",
+    "source": "drawing",
+    "name": "Lena’s sound drawing",
+    "kind": "photo",
+    "text": "Three symbols show a knock, a bell, then a voice.",
+    "midnight": false
+  },
+  {
+    "id": "minute-4",
+    "caseId": "minute",
+    "source": "archive2",
+    "name": "Signal log",
+    "kind": "document",
+    "text": "The knock is logged at 23:58 and the bell at 23:59.",
+    "midnight": false
+  },
+  {
+    "id": "minute-5",
+    "caseId": "minute",
+    "source": "archive2",
+    "name": "Clock repair slip",
+    "kind": "document",
+    "text": "The master clock was reset to 23:57 after every midnight reading.",
+    "midnight": false
+  },
+  {
+    "id": "minute-6",
+    "caseId": "minute",
+    "source": "archive2",
+    "name": "Clock photograph",
+    "kind": "photo",
+    "text": "The clock face displays midnight; its pendulum has not stopped.",
+    "midnight": false
+  },
+  {
+    "id": "minute-7",
+    "caseId": "minute",
+    "source": "archive2",
+    "name": "Clockwork recording",
+    "kind": "audio",
+    "text": "Three ticks repeat after a long silence.",
+    "midnight": false
+  },
+  {
+    "id": "minute-8",
+    "caseId": "minute",
+    "source": "archive2",
+    "name": "Reversed clock face",
+    "kind": "supernatural",
+    "text": "The reflection reads 23:57 when the face reads midnight.",
+    "midnight": true
+  },
+  {
+    "id": "photo-1",
+    "caseId": "photo",
+    "source": "photo",
+    "name": "Reconstructed photograph",
+    "kind": "photo",
+    "text": "Three people stand outside cabin 07. One resembles the traveller.",
+    "midnight": false
+  },
+  {
+    "id": "photo-2",
+    "caseId": "photo",
+    "source": "case",
+    "name": "Recovered photo fragment",
+    "kind": "belonging",
+    "text": "A fragment from Rowan’s case contains the left edge of the image.",
+    "midnight": false
+  },
+  {
+    "id": "photo-3",
+    "caseId": "photo",
+    "source": "detective",
+    "name": "Detective testimony",
+    "kind": "testimony",
+    "text": "Mara says she has never seen the traveller before this journey.",
+    "midnight": false
+  },
+  {
+    "id": "photo-4",
+    "caseId": "photo",
+    "source": "archive3",
+    "name": "Photographer’s negative",
+    "kind": "photo",
+    "text": "The negative shows the same three figures and a numbered door.",
+    "midnight": false
+  },
+  {
+    "id": "photo-5",
+    "caseId": "photo",
+    "source": "archive3",
+    "name": "Studio receipt",
+    "kind": "document",
+    "text": "The print was ordered eleven years before the current journey.",
+    "midnight": false
+  },
+  {
+    "id": "photo-6",
+    "caseId": "photo",
+    "source": "archive3",
+    "name": "Contact sheet",
+    "kind": "photo",
+    "text": "Successive exposures show the same figure moving between frames.",
+    "midnight": false
+  },
+  {
+    "id": "photo-7",
+    "caseId": "photo",
+    "source": "archive3",
+    "name": "Torn corner",
+    "kind": "belonging",
+    "text": "The torn edge matches the recovered fragment.",
+    "midnight": false
+  },
+  {
+    "id": "photo-8",
+    "caseId": "photo",
+    "source": "archive3",
+    "name": "Changing portrait",
+    "kind": "supernatural",
+    "text": "At midnight the face in the print turns toward the viewer.",
+    "midnight": true
+  },
+  {
+    "id": "ward-1",
+    "caseId": "ward",
+    "source": "cabinet",
+    "name": "Railway incident report",
+    "kind": "document",
+    "text": "Seven passengers were recorded; one was unaccounted for.",
+    "midnight": false
+  },
+  {
+    "id": "ward-2",
+    "caseId": "ward",
+    "source": "clara",
+    "name": "Clara’s testimony",
+    "kind": "testimony",
+    "text": "Clara recalls a patient transferred without a name.",
+    "midnight": false
+  },
+  {
+    "id": "ward-3",
+    "caseId": "ward",
+    "source": "archive4",
+    "name": "Ward admission sheet",
+    "kind": "document",
+    "text": "Bed 07 was assigned to an unnamed patient.",
+    "midnight": false
+  },
+  {
+    "id": "ward-4",
+    "caseId": "ward",
+    "source": "archive4",
+    "name": "Transfer order",
+    "kind": "document",
+    "text": "The patient was transferred to the railway at 23:57.",
+    "midnight": false
+  },
+  {
+    "id": "ward-5",
+    "caseId": "ward",
+    "source": "archive4",
+    "name": "Ward photograph",
+    "kind": "photo",
+    "text": "The bed is empty but a coat hangs beside it.",
+    "midnight": false
+  },
+  {
+    "id": "ward-6",
+    "caseId": "ward",
+    "source": "archive4",
+    "name": "Medical wristband",
+    "kind": "belonging",
+    "text": "The wristband carries the number 07.",
+    "midnight": false
+  },
+  {
+    "id": "ward-7",
+    "caseId": "ward",
+    "source": "archive4",
+    "name": "Nurse’s recording",
+    "kind": "audio",
+    "text": "A nurse reads a transfer time of 23:57.",
+    "midnight": false
+  },
+  {
+    "id": "ward-8",
+    "caseId": "ward",
+    "source": "archive4",
+    "name": "Blank discharge slip",
+    "kind": "supernatural",
+    "text": "A discharge date appears only after midnight.",
+    "midnight": true
+  },
+  {
+    "id": "engine-1",
+    "caseId": "engine",
+    "source": "thomas",
+    "name": "Mechanic testimony",
+    "kind": "testimony",
+    "text": "Thomas claims the engine stopped years ago.",
+    "midnight": false
+  },
+  {
+    "id": "engine-2",
+    "caseId": "engine",
+    "source": "v6panel",
+    "name": "Service panel inspection",
+    "kind": "belonging",
+    "text": "A restored panel receives power despite the missing engine supply.",
+    "midnight": false
+  },
+  {
+    "id": "engine-3",
+    "caseId": "engine",
+    "source": "archive5",
+    "name": "Maintenance ledger",
+    "kind": "document",
+    "text": "The locomotive was withdrawn with a seized drive.",
+    "midnight": false
+  },
+  {
+    "id": "engine-4",
+    "caseId": "engine",
+    "source": "archive5",
+    "name": "Engine diagram",
+    "kind": "photo",
+    "text": "The diagram shows the disconnected supply cable.",
+    "midnight": false
+  },
+  {
+    "id": "engine-5",
+    "caseId": "engine",
+    "source": "archive5",
+    "name": "Electrical readings",
+    "kind": "document",
+    "text": "The panel is energised but the upstream feed is zero.",
+    "midnight": false
+  },
+  {
+    "id": "engine-6",
+    "caseId": "engine",
+    "source": "archive5",
+    "name": "Engine recording",
+    "kind": "audio",
+    "text": "Wheel rhythm continues while the engine itself is silent.",
+    "midnight": false
+  },
+  {
+    "id": "engine-7",
+    "caseId": "engine",
+    "source": "archive5",
+    "name": "Broken drive pin",
+    "kind": "belonging",
+    "text": "The recovered pin is fractured across its load-bearing surface.",
+    "midnight": false
+  },
+  {
+    "id": "engine-8",
+    "caseId": "engine",
+    "source": "archive5",
+    "name": "Impossible gauge",
+    "kind": "supernatural",
+    "text": "The pressure needle falls below zero after midnight.",
+    "midnight": true
+  },
+  {
+    "id": "manifest-1",
+    "caseId": "manifest",
+    "source": "door",
+    "name": "Cabin letter",
+    "kind": "document",
+    "text": "The letter is addressed to the traveller and says: You have done this before.",
+    "midnight": false
+  },
+  {
+    "id": "manifest-2",
+    "caseId": "manifest",
+    "source": "luggage",
+    "name": "Future luggage tag",
+    "kind": "belonging",
+    "text": "The tag carries the traveller’s initials and tomorrow’s departure.",
+    "midnight": false
+  },
+  {
+    "id": "manifest-3",
+    "caseId": "manifest",
+    "source": "mirror",
+    "name": "Mirror latch",
+    "kind": "supernatural",
+    "text": "A reflection reveals a concealed latch behind cabin 07.",
+    "midnight": true
+  },
+  {
+    "id": "manifest-4",
+    "caseId": "manifest",
+    "source": "archive6",
+    "name": "Earlier passenger list",
+    "kind": "document",
+    "text": "A previous list includes the same seat and ticket number.",
+    "midnight": false
+  },
+  {
+    "id": "manifest-5",
+    "caseId": "manifest",
+    "source": "archive6",
+    "name": "Handwriting comparison",
+    "kind": "photo",
+    "text": "The letter and prior list share unusual letter shapes.",
+    "midnight": false
+  },
+  {
+    "id": "manifest-6",
+    "caseId": "manifest",
+    "source": "archive6",
+    "name": "Station map",
+    "kind": "document",
+    "text": "The final station is absent from the public route.",
+    "midnight": false
+  },
+  {
+    "id": "manifest-7",
+    "caseId": "manifest",
+    "source": "archive6",
+    "name": "Conductor recording",
+    "kind": "audio",
+    "text": "The voice repeats: retain the ticket from your previous journey.",
+    "midnight": false
+  },
+  {
+    "id": "manifest-8",
+    "caseId": "manifest",
+    "source": "archive6",
+    "name": "Unsent postcard",
+    "kind": "belonging",
+    "text": "A blank postcard is addressed to the traveller’s seat.",
+    "midnight": false
+  },
+  {
+    "id": "manifest-9",
+    "caseId": "manifest",
+    "source": "archive6",
+    "name": "Reverse manifest",
+    "kind": "supernatural",
+    "text": "A second manifest appears in the glass after midnight.",
+    "midnight": true
+  }
+]

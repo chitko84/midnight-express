@@ -1,0 +1,7 @@
+It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost:4173/game.html
+Call log:
+  - navigating to "http://localhost:4173/game.html", waiting until "domcontentloaded"
+
+No interactive browser output captured. No policy bypass attempted.

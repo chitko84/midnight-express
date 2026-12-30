@@ -1,0 +1,10 @@
+Browser executables: /home/oai/.cache/ms-playwright/chromium-1200/chrome-linux64/chrome /home/oai/.cache/ms-playwright/firefox-1497/firefox/firefox
+http://127.0.0.1:4188/ Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:4188/
+Call log:
+  - navigating to "http://127.0.0.1:4188/", waiting until "domcontentloaded"
+
+http://localhost:4188/game.html Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost:4188/game.html
+Call log:
+  - navigating to "http://localhost:4188/game.html", waiting until "domcontentloaded"
+
+Installed Playwright Firefox: False

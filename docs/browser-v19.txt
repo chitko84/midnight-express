@@ -1,0 +1,21 @@
+Chromium executable: /home/oai/.cache/ms-playwright/chromium-1200/chrome-linux64/chrome False
+Firefox executable: /home/oai/.cache/ms-playwright/firefox-1497/firefox/firefox False
+Browser startup: BrowserType.launch: Executable doesn't exist at /home/oai/.cache/ms-playwright/chromium_headless_shell-1200/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+Chromium executable: /home/oai/.cache/ms-playwright/chromium-1200/chrome-linux64/chrome False
+Firefox executable: /home/oai/.cache/ms-playwright/firefox-1497/firefox/firefox False
+Navigation blocked or failed: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:4191/
+Call log:
+  - navigating to "http://127.0.0.1:4191/", waiting until "domcontentloaded"
+
+Navigation blocked or failed: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost:4191/game.html
+Call log:
+  - navigating to "http://localhost:4191/game.html", waiting until "domcontentloaded"
+

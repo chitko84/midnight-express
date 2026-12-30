@@ -1,0 +1,1220 @@
+
+> midnight-express@13.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: four graphics presets progressively increase effects
+ok 1 - four graphics presets progressively increase effects
+  ---
+  duration_ms: 1.521374
+  type: 'test'
+  ...
+# Subtest: camera clamps at all zoom levels and click coordinates invert projection
+ok 2 - camera clamps at all zoom levels and click coordinates invert projection
+  ---
+  duration_ms: 0.240583
+  type: 'test'
+  ...
+# Subtest: six sprite sheets have 8 frames by 6 rows; expression portraits have four frames
+ok 3 - six sprite sheets have 8 frames by 6 rows; expression portraits have four frames
+  ---
+  duration_ms: 0.982712
+  type: 'test'
+  ...
+# Subtest: six room variants and six cinematic assets exist
+ok 4 - six room variants and six cinematic assets exist
+  ---
+  duration_ms: 1.820449
+  type: 'test'
+  ...
+# Subtest: new optional lore objects preserve V1 checkpoint format
+ok 5 - new optional lore objects preserve V1 checkpoint format
+  ---
+  duration_ms: 0.664481
+  type: 'test'
+  ...
+# Subtest: renderer executes all room, reality and quality combinations using a simulated canvas
+ok 6 - renderer executes all room, reality and quality combinations using a simulated canvas
+  ---
+  duration_ms: 23.741803
+  type: 'test'
+  ...
+# Subtest: weather and moving landscapes progress through configured phases
+ok 7 - weather and moving landscapes progress through configured phases
+  ---
+  duration_ms: 3.246254
+  type: 'test'
+  ...
+# Subtest: flashlight drains and shuts down at zero; spare restores power
+ok 8 - flashlight drains and shuts down at zero; spare restores power
+  ---
+  duration_ms: 0.309006
+  type: 'test'
+  ...
+# Subtest: brightness affects consumption
+ok 9 - brightness affects consumption
+  ---
+  duration_ms: 0.187062
+  type: 'test'
+  ...
+# Subtest: post-midnight events are rare, transient and do not change story
+ok 10 - post-midnight events are rare, transient and do not change story
+  ---
+  duration_ms: 0.229686
+  type: 'test'
+  ...
+# Subtest: thunder cooldown prevents repeated triggers
+ok 11 - thunder cooldown prevents repeated triggers
+  ---
+  duration_ms: 0.255725
+  type: 'test'
+  ...
+# Subtest: accessibility settings independently gate effects and reduced motion disables flashes
+ok 12 - accessibility settings independently gate effects and reduced motion disables flashes
+  ---
+  duration_ms: 0.659324
+  type: 'test'
+  ...
+# Subtest: optional battery and lore preserve V1 checkpoint shape
+ok 13 - optional battery and lore preserve V1 checkpoint shape
+  ---
+  duration_ms: 0.357569
+  type: 'test'
+  ...
+# Subtest: all V4 backgrounds and native sprite sheets have expected dimensions
+ok 14 - all V4 backgrounds and native sprite sheets have expected dimensions
+  ---
+  duration_ms: 10.686681
+  type: 'test'
+  ...
+# Subtest: V4 renderer runs all rooms, reality variants and presets, with and without accessibility effects
+ok 15 - V4 renderer runs all rooms, reality variants and presets, with and without accessibility effects
+  ---
+  duration_ms: 29.451491
+  type: 'test'
+  ...
+# Subtest: all eight original score files exist and have MP3 headers
+ok 16 - all eight original score files exist and have MP3 headers
+  ---
+  duration_ms: 7.243361
+  type: 'test'
+  ...
+# Subtest: adaptive music uses each of the eight contexts and danger overrides speech
+ok 17 - adaptive music uses each of the eight contexts and danger overrides speech
+  ---
+  duration_ms: 0.885135
+  type: 'test'
+  ...
+# Subtest: legacy and invalid audio settings are normalized; each channel is independent
+ok 18 - legacy and invalid audio settings are normalized; each channel is independent
+  ---
+  duration_ms: 0.257828
+  type: 'test'
+  ...
+# Subtest: footsteps respond to material and stance
+ok 19 - footsteps respond to material and stance
+  ---
+  duration_ms: 0.188254
+  type: 'test'
+  ...
+# Subtest: sound puzzle solution is exact and optional evidence survives the previous save format
+ok 20 - sound puzzle solution is exact and optional evidence survives the previous save format
+  ---
+  duration_ms: 0.657712
+  type: 'test'
+  ...
+# Subtest: six announcement variants differ before and after midnight
+ok 21 - six announcement variants differ before and after midnight
+  ---
+  duration_ms: 0.101412
+  type: 'test'
+  ...
+# Subtest: audio engine safe to call before activation
+ok 22 - audio engine safe to call before activation
+  ---
+  duration_ms: 0.544661
+  type: 'test'
+  ...
+# Subtest: V5 assets have native 5760x1920 backgrounds and 192x384 sprite cells
+ok 23 - V5 assets have native 5760x1920 backgrounds and 192x384 sprite cells
+  ---
+  duration_ms: 21.295555
+  type: 'test'
+  ...
+# Subtest: V5 simulated canvas supports all room/reality/preset/reduced-motion combinations
+ok 24 - V5 simulated canvas supports all room/reality/preset/reduced-motion combinations
+  ---
+  duration_ms: 32.434238
+  type: 'test'
+  ...
+# Subtest: audio graph routes five channels and cues in a simulated Web Audio context
+ok 25 - audio graph routes five channels and cues in a simulated Web Audio context
+  ---
+  duration_ms: 2.112415
+  type: 'test'
+  ...
+# Subtest: eight independent playable appearances, four male and four female
+ok 26 - eight independent playable appearances, four male and four female
+  ---
+  duration_ms: 1.058155
+  type: 'test'
+  ...
+# Subtest: all avatars survive save and restore without affecting other state
+ok 27 - all avatars survive save and restore without affecting other state
+  ---
+  duration_ms: 1.32024
+  type: 'test'
+  ...
+# Subtest: legacy and invalid avatar saves fall back safely to the original
+ok 28 - legacy and invalid avatar saves fall back safely to the original
+  ---
+  duration_ms: 0.167723
+  type: 'test'
+  ...
+# Subtest: every avatar can complete the original five puzzle path
+ok 29 - every avatar can complete the original five puzzle path
+  ---
+  duration_ms: 0.427684
+  type: 'test'
+  ...
+# Subtest: all avatar sprite sheets, compact sheets, portraits and preview images are bundled
+ok 30 - all avatar sprite sheets, compact sheets, portraits and preview images are bundled
+  ---
+  duration_ms: 8.709992
+  type: 'test'
+  ...
+# Subtest: renderer uses selected player sprite in each preset
+ok 31 - renderer uses selected player sprite in each preset
+  ---
+  duration_ms: 21.871553
+  type: 'test'
+  ...
+# Subtest: public play links enter character selection, while Continue restores saved state
+ok 32 - public play links enter character selection, while Continue restores saved state
+  ---
+  duration_ms: 1.242243
+  type: 'test'
+  ...
+# Subtest: chapter content has six acts, ten planned chapter names, 20 authored records and five optional mysteries
+ok 33 - chapter content has six acts, ten planned chapter names, 20 authored records and five optional mysteries
+  ---
+  duration_ms: 1.088561
+  type: 'test'
+  ...
+# Subtest: 25 distinct character topics, 50 nonempty branch responses
+ok 34 - 25 distinct character topics, 50 nonempty branch responses
+  ---
+  duration_ms: 0.339292
+  type: 'test'
+  ...
+# Subtest: new platform has all three record targets, physical station and boarding gate
+ok 35 - new platform has all three record targets, physical station and boarding gate
+  ---
+  duration_ms: 0.927208
+  type: 'test'
+  ...
+# Subtest: records require the proper carriage and act; collection is idempotent
+ok 36 - records require the proper carriage and act; collection is idempotent
+  ---
+  duration_ms: 1.349945
+  type: 'test'
+  ...
+# Subtest: station and train progress cannot advance without required records and puzzles
+ok 37 - station and train progress cannot advance without required records and puzzles
+  ---
+  duration_ms: 1.425839
+  type: 'test'
+  ...
+# Subtest: choice affects relationships once, branch cannot be farmed, and next-chapter flags reflect promise
+ok 38 - choice affects relationships once, branch cannot be farmed, and next-chapter flags reflect promise
+  ---
+  duration_ms: 0.998836
+  type: 'test'
+  ...
+# Subtest: campaign boundaries restrict forward movement before relevant acts while legacy access stays open
+ok 39 - campaign boundaries restrict forward movement before relevant acts while legacy access stays open
+  ---
+  duration_ms: 1.500061
+  type: 'test'
+  ...
+# Subtest: first midnight waits for watch and relay and then records Rowan disappearance
+ok 40 - first midnight waits for watch and relay and then records Rowan disappearance
+  ---
+  duration_ms: 2.337394
+  type: 'test'
+  ...
+# Subtest: identity investigation requires all three valid connections and conclusion before next act
+ok 41 - identity investigation requires all three valid connections and conclusion before next act
+  ---
+  duration_ms: 3.733899
+  type: 'test'
+  ...
+# Subtest: hiding time resets on noise and emergency light alternative is idempotent
+ok 42 - hiding time resets on noise and emergency light alternative is idempotent
+  ---
+  duration_ms: 0.594587
+  type: 'test'
+  ...
+# Subtest: completed chapter never advances into an unreleased chapter
+ok 43 - completed chapter never advances into an unreleased chapter
+  ---
+  duration_ms: 2.757737
+  type: 'test'
+  ...
+# Subtest: all five optional discoveries are attainable without changing mandatory puzzle progress
+ok 44 - all five optional discoveries are attainable without changing mandatory puzzle progress
+  ---
+  duration_ms: 1.978693
+  type: 'test'
+  ...
+# Subtest: legacy V1–V12 positions and progress are preserved with appropriate campaign migration
+ok 45 - legacy V1–V12 positions and progress are preserved with appropriate campaign migration
+  ---
+  duration_ms: 1.356515
+  type: 'test'
+  ...
+# Subtest: save position nine is valid only with campaign marker; out-of-range positions rejected
+ok 46 - save position nine is valid only with campaign marker; out-of-range positions rejected
+  ---
+  duration_ms: 0.739555
+  type: 'test'
+  ...
+# Subtest: campaign state normalization filters unknown clues, impossible choices and invalid acts
+ok 47 - campaign state normalization filters unknown clues, impossible choices and invalid acts
+  ---
+  duration_ms: 0.260643
+  type: 'test'
+  ...
+# Subtest: partial mechanism, hint, selected avatar and act progress survive JSON envelope
+ok 48 - partial mechanism, hint, selected avatar and act progress survive JSON envelope
+  ---
+  duration_ms: 1.047008
+  type: 'test'
+  ...
+# Subtest: danger recovery preserves campaign choice and records while returning to safe position
+ok 49 - danger recovery preserves campaign choice and records while returning to safe position
+  ---
+  duration_ms: 3.315909
+  type: 'test'
+  ...
+# Subtest: complete model walkthrough and save restoration for Adrian
+ok 50 - complete model walkthrough and save restoration for Adrian
+  ---
+  duration_ms: 3.727139
+  type: 'test'
+  ...
+# Subtest: complete model walkthrough and save restoration for Ellis
+ok 51 - complete model walkthrough and save restoration for Ellis
+  ---
+  duration_ms: 2.532518
+  type: 'test'
+  ...
+# Subtest: complete model walkthrough and save restoration for Julian
+ok 52 - complete model walkthrough and save restoration for Julian
+  ---
+  duration_ms: 2.522393
+  type: 'test'
+  ...
+# Subtest: complete model walkthrough and save restoration for Noah
+ok 53 - complete model walkthrough and save restoration for Noah
+  ---
+  duration_ms: 2.654582
+  type: 'test'
+  ...
+# Subtest: complete model walkthrough and save restoration for Iris
+ok 54 - complete model walkthrough and save restoration for Iris
+  ---
+  duration_ms: 2.353468
+  type: 'test'
+  ...
+# Subtest: complete model walkthrough and save restoration for Selene
+ok 55 - complete model walkthrough and save restoration for Selene
+  ---
+  duration_ms: 2.447319
+  type: 'test'
+  ...
+# Subtest: complete model walkthrough and save restoration for Amara
+ok 56 - complete model walkthrough and save restoration for Amara
+  ---
+  duration_ms: 2.188079
+  type: 'test'
+  ...
+# Subtest: complete model walkthrough and save restoration for Violet
+ok 57 - complete model walkthrough and save restoration for Violet
+  ---
+  duration_ms: 2.145795
+  type: 'test'
+  ...
+# Subtest: all new chapter illustration files, station backgrounds and score files exist
+ok 58 - all new chapter illustration files, station backgrounds and score files exist
+  ---
+  duration_ms: 0.797072
+  type: 'test'
+  ...
+# Subtest: chapter-specific audio selection preserves old themes outside campaign
+ok 59 - chapter-specific audio selection preserves old themes outside campaign
+  ---
+  duration_ms: 0.137547
+  type: 'test'
+  ...
+# Subtest: all ten locations render across five realities and four quality presets on simulated canvas
+ok 60 - all ten locations render across five realities and four quality presets on simulated canvas
+  ---
+  duration_ms: 44.12342
+  type: 'test'
+  ...
+# Subtest: three independent local fallback slots store separate campaign stages
+ok 61 - three independent local fallback slots store separate campaign stages
+  ---
+  duration_ms: 1.503126
+  type: 'test'
+  ...
+# Subtest: UI wires chapter journal, selector, cinematic skip, protected replay and completion exploration
+ok 62 - UI wires chapter journal, selector, cinematic skip, protected replay and completion exploration
+  ---
+  duration_ms: 0.589458
+  type: 'test'
+  ...
+# Subtest: V10 defines fifteen unique entities across all five realities
+ok 63 - V10 defines fifteen unique entities across all five realities
+  ---
+  duration_ms: 1.648815
+  type: 'test'
+  ...
+# Subtest: enemy state is added safely to a legacy V9 save
+ok 64 - enemy state is added safely to a legacy V9 save
+  ---
+  duration_ms: 0.788769
+  type: 'test'
+  ...
+# Subtest: enemies do not spawn before the first midnight
+ok 65 - enemies do not spawn before the first midnight
+  ---
+  duration_ms: 0.565954
+  type: 'test'
+  ...
+# Subtest: first eligible encounter spawns a creature from the current reality
+ok 66 - first eligible encounter spawns a creature from the current reality
+  ---
+  duration_ms: 0.306522
+  type: 'test'
+  ...
+# Subtest: visible player triggers hunt behaviour
+ok 67 - visible player triggers hunt behaviour
+  ---
+  duration_ms: 0.230337
+  type: 'test'
+  ...
+# Subtest: crouching and hiding reduce sound detection
+ok 68 - crouching and hiding reduce sound detection
+  ---
+  duration_ms: 0.165399
+  type: 'test'
+  ...
+# Subtest: flashlight repels the Limner at close range
+ok 69 - flashlight repels the Limner at close range
+  ---
+  duration_ms: 0.200623
+  type: 'test'
+  ...
+# Subtest: environmental distraction redirects an active enemy
+ok 70 - environmental distraction redirects an active enemy
+  ---
+  duration_ms: 0.195816
+  type: 'test'
+  ...
+# Subtest: enemy attack causes injury but does not use direct combat
+ok 71 - enemy attack causes injury but does not use direct combat
+  ---
+  duration_ms: 0.305451
+  type: 'test'
+  ...
+# Subtest: severe encounter returns the player to a safe checkpoint without permanent loss
+ok 72 - severe encounter returns the player to a safe checkpoint without permanent loss
+  ---
+  duration_ms: 0.373964
+  type: 'test'
+  ...
+# Subtest: field notes reveal only the current reality weaknesses
+ok 73 - field notes reveal only the current reality weaknesses
+  ---
+  duration_ms: 0.280703
+  type: 'test'
+  ...
+# Subtest: safe checkpoints and persistent enemy log can be recorded
+ok 74 - safe checkpoints and persistent enemy log can be recorded
+  ---
+  duration_ms: 0.224729
+  type: 'test'
+  ...
+# Subtest: Night Porter can search a hiding place rather than relying only on direct sight
+ok 75 - Night Porter can search a hiding place rather than relying only on direct sight
+  ---
+  duration_ms: 0.142264
+  type: 'test'
+  ...
+# Subtest: ten original creature sprite sheets, compact sheets and portraits are bundled at expected dimensions
+ok 76 - ten original creature sprite sheets, compact sheets and portraits are bundled at expected dimensions
+  ---
+  duration_ms: 5.940766
+  type: 'test'
+  ...
+# Subtest: each creature has a unique weakness, realm and behaviour profile
+ok 77 - each creature has a unique weakness, realm and behaviour profile
+  ---
+  duration_ms: 0.184358
+  type: 'test'
+  ...
+# Subtest: 36 item artworks exist, have unique IDs and 384px dimensions
+ok 78 - 36 item artworks exist, have unique IDs and 384px dimensions
+  ---
+  duration_ms: 4.37123
+  type: 'test'
+  ...
+# Subtest: legacy save is intact; inventory extension initializes without deleting items
+ok 79 - legacy save is intact; inventory extension initializes without deleting items
+  ---
+  duration_ms: 0.894459
+  type: 'test'
+  ...
+# Subtest: collect containers once; no duplicated items after save restore
+ok 80 - collect containers once; no duplicated items after save restore
+  ---
+  duration_ms: 0.35136
+  type: 'test'
+  ...
+# Subtest: combination recipes require owned distinct inputs and cannot duplicate output
+ok 81 - combination recipes require owned distinct inputs and cannot duplicate output
+  ---
+  duration_ms: 0.587576
+  type: 'test'
+  ...
+# Subtest: six optional puzzles have prerequisites and rewards; original solved array stays unchanged
+ok 82 - six optional puzzles have prerequisites and rewards; original solved array stays unchanged
+  ---
+  duration_ms: 0.693145
+  type: 'test'
+  ...
+# Subtest: corrupted objects reveal details only after midnight
+ok 83 - corrupted objects reveal details only after midnight
+  ---
+  duration_ms: 0.264258
+  type: 'test'
+  ...
+# Subtest: spare battery is consumable and persists
+ok 84 - spare battery is consumable and persists
+  ---
+  duration_ms: 0.20517
+  type: 'test'
+  ...
+# Subtest: baggage exit is reachable, fourth room movement and save are valid
+ok 85 - baggage exit is reachable, fourth room movement and save are valid
+  ---
+  duration_ms: 2.113125
+  type: 'test'
+  ...
+# Subtest: eight native backgrounds and compact versions, six sprite sheets and portraits
+ok 86 - eight native backgrounds and compact versions, six sprite sheets and portraits
+  ---
+  duration_ms: 28.40923
+  type: 'test'
+  ...
+# Subtest: V6 simulated rendering supports all 64 room/reality/preset/motion combinations
+ok 87 - V6 simulated rendering supports all 64 room/reality/preset/motion combinations
+  ---
+  duration_ms: 26.934285
+  type: 'test'
+  ...
+# Subtest: 50 individually authored records, six cases, 18 valid connections
+ok 88 - 50 individually authored records, six cases, 18 valid connections
+  ---
+  duration_ms: 1.226694
+  type: 'test'
+  ...
+# Subtest: discovery requires source and midnight where specified; duplicate searches do not duplicate records
+ok 89 - discovery requires source and midnight where specified; duplicate searches do not duplicate records
+  ---
+  duration_ms: 0.58331
+  type: 'test'
+  ...
+# Subtest: existing progress can migrate into the case archive
+ok 90 - existing progress can migrate into the case archive
+  ---
+  duration_ms: 0.157007
+  type: 'test'
+  ...
+# Subtest: all 50 clues and six cases can be resolved using their authored source and connection gates
+ok 91 - all 50 clues and six cases can be resolved using their authored source and connection gates
+  ---
+  duration_ms: 2.757988
+  type: 'test'
+  ...
+# Subtest: red herrings cannot count as supported deductions; hidden and cross-case links rejected
+ok 92 - red herrings cannot count as supported deductions; hidden and cross-case links rejected
+  ---
+  duration_ms: 0.216576
+  type: 'test'
+  ...
+# Subtest: timeline requires recovered timetable and signal log and exact chronological order
+ok 93 - timeline requires recovered timetable and signal log and exact chronological order
+  ---
+  duration_ms: 0.356367
+  type: 'test'
+  ...
+# Subtest: all eight avatars keep custom player names and investigation state through save restoration
+ok 94 - all eight avatars keep custom player names and investigation state through save restoration
+  ---
+  duration_ms: 1.55882
+  type: 'test'
+  ...
+# Subtest: archive entrance, six cabinet locations and exit are reachable with movement boundaries
+ok 95 - archive entrance, six cabinet locations and exit are reachable with movement boundaries
+  ---
+  duration_ms: 1.098987
+  type: 'test'
+  ...
+# Subtest: native archive art dimensions and all evidence assets verified
+ok 96 - native archive art dimensions and all evidence assets verified
+  ---
+  duration_ms: 1.793393
+  type: 'test'
+  ...
+# Subtest: archive renders both realities in all four presets using simulated canvas
+ok 97 - archive renders both realities in all four presets using simulated canvas
+  ---
+  duration_ms: 9.864011
+  type: 'test'
+  ...
+# Subtest: motion accelerates then brakes without overshooting aisle bounds
+ok 98 - motion accelerates then brakes without overshooting aisle bounds
+  ---
+  duration_ms: 1.355293
+  type: 'test'
+  ...
+# Subtest: running drains stamina, exhaustion recovers before next sprint
+ok 99 - running drains stamina, exhaustion recovers before next sprint
+  ---
+  duration_ms: 0.692384
+  type: 'test'
+  ...
+# Subtest: crouch reduces movement speed and noise; hiding stops motion
+ok 100 - crouch reduces movement speed and noise; hiding stops motion
+  ---
+  duration_ms: 0.279992
+  type: 'test'
+  ...
+# Subtest: door motion gates transition and supports both directions
+ok 101 - door motion gates transition and supports both directions
+  ---
+  duration_ms: 0.779395
+  type: 'test'
+  ...
+# Subtest: NPC locations used by interaction and missing Rowan remains absent
+ok 102 - NPC locations used by interaction and missing Rowan remains absent
+  ---
+  duration_ms: 0.669619
+  type: 'test'
+  ...
+# Subtest: noise raises alert in corrupted passenger carriage and quiet lowers it
+ok 103 - noise raises alert in corrupted passenger carriage and quiet lowers it
+  ---
+  duration_ms: 0.381074
+  type: 'test'
+  ...
+# Subtest: controller deadzone and standard button mapping
+ok 104 - controller deadzone and standard button mapping
+  ---
+  duration_ms: 0.732344
+  type: 'test'
+  ...
+# Subtest: new interactions have valid kinds and optional clues; old saves restore unchanged
+ok 105 - new interactions have valid kinds and optional clues; old saves restore unchanged
+  ---
+  duration_ms: 0.29234
+  type: 'test'
+  ...
+# Subtest: all native V3 backgrounds and sprite sheets have doubled dimensions
+ok 106 - all native V3 backgrounds and sprite sheets have doubled dimensions
+  ---
+  duration_ms: 1.516125
+  type: 'test'
+  ...
+# Subtest: V3 rendering across six environment variants and four presets with simulated canvas
+ok 107 - V3 rendering across six environment variants and four presets with simulated canvas
+  ---
+  duration_ms: 17.543618
+  type: 'test'
+  ...
+# Subtest: 10 distinct interactive identities; Rowan disappears and Passenger 07 replaces him
+ok 108 - 10 distinct interactive identities; Rowan disappears and Passenger 07 replaces him
+  ---
+  duration_ms: 1.270225
+  type: 'test'
+  ...
+# Subtest: legacy save shape remains identical until NPC module is used
+ok 109 - legacy save shape remains identical until NPC module is used
+  ---
+  duration_ms: 1.550057
+  type: 'test'
+  ...
+# Subtest: relationship choices persist and repeating choices does not farm trust
+ok 110 - relationship choices persist and repeating choices does not farm trust
+  ---
+  duration_ms: 0.700787
+  type: 'test'
+  ...
+# Subtest: evidence is required for contradiction and gates secrets
+ok 111 - evidence is required for contradiction and gates secrets
+  ---
+  duration_ms: 0.72919
+  type: 'test'
+  ...
+# Subtest: seven quests require actual evidence and reward once without changing original puzzle progression
+ok 112 - seven quests require actual evidence and reward once without changing original puzzle progression
+  ---
+  duration_ms: 0.600345
+  type: 'test'
+  ...
+# Subtest: new NPC conversations do not count toward original midnight trigger
+ok 113 - new NPC conversations do not count toward original midnight trigger
+  ---
+  duration_ms: 0.379532
+  type: 'test'
+  ...
+# Subtest: companions require trust, follow across rooms, and stop at midnight
+ok 114 - companions require trust, follow across rooms, and stop at midnight
+  ---
+  duration_ms: 0.544511
+  type: 'test'
+  ...
+# Subtest: routines change by time, exchange lines change at midnight, and ending flags are derived
+ok 115 - routines change by time, exchange lines change at midnight, and ending flags are derived
+  ---
+  duration_ms: 1.274552
+  type: 'test'
+  ...
+# Subtest: all 11 sprite sheets, compact versions, 88 portrait cells and 8 environment backgrounds have expected dimensions
+ok 116 - all 11 sprite sheets, compact versions, 88 portrait cells and 8 environment backgrounds have expected dimensions
+  ---
+  duration_ms: 11.599868
+  type: 'test'
+  ...
+# Subtest: V7 renderer supports all rooms and presets with simulated canvas
+ok 117 - V7 renderer supports all rooms and presets with simulated canvas
+  ---
+  duration_ms: 44.44153
+  type: 'test'
+  ...
+# Subtest: 24 unique authored mechanisms cover five interaction types and eleven stations
+ok 118 - 24 unique authored mechanisms cover five interaction types and eleven stations
+  ---
+  duration_ms: 1.185427
+  type: 'test'
+  ...
+# Subtest: full dependency chain is solvable using only exposed manipulation commands
+ok 119 - full dependency chain is solvable using only exposed manipulation commands
+  ---
+  duration_ms: 23.068949
+  type: 'test'
+  ...
+# Subtest: all valid bypass alternatives resolve the same mechanism
+ok 120 - all valid bypass alternatives resolve the same mechanism
+  ---
+  duration_ms: 0.473274
+  type: 'test'
+  ...
+# Subtest: discovery requires the mechanism station carriage
+ok 121 - discovery requires the mechanism station carriage
+  ---
+  duration_ms: 0.11278
+  type: 'test'
+  ...
+# Subtest: dependency gates cannot be bypassed by direct submission or manipulation
+ok 122 - dependency gates cannot be bypassed by direct submission or manipulation
+  ---
+  duration_ms: 0.336067
+  type: 'test'
+  ...
+# Subtest: mirror and memory mechanisms enforce reality and prior discovery
+ok 123 - mirror and memory mechanisms enforce reality and prior discovery
+  ---
+  duration_ms: 0.538272
+  type: 'test'
+  ...
+# Subtest: four progressive hints persist without consuming extra hints when reopened
+ok 124 - four progressive hints persist without consuming extra hints when reopened
+  ---
+  duration_ms: 0.549759
+  type: 'test'
+  ...
+# Subtest: adaptive assistance thresholds differ by difficulty and never auto-solve
+ok 125 - adaptive assistance thresholds differ by difficulty and never auto-solve
+  ---
+  duration_ms: 2.97831
+  type: 'test'
+  ...
+# Subtest: incorrect arrangements are retryable and reset preserves hints and attempts
+ok 126 - incorrect arrangements are retryable and reset preserves hints and attempts
+  ---
+  duration_ms: 0.569258
+  type: 'test'
+  ...
+# Subtest: optional timer expires into untimed mode without discarding arrangement
+ok 127 - optional timer expires into untimed mode without discarding arrangement
+  ---
+  duration_ms: 1.329915
+  type: 'test'
+  ...
+# Subtest: timed challenge remains optional in every difficulty
+ok 128 - timed challenge remains optional in every difficulty
+  ---
+  duration_ms: 1.812463
+  type: 'test'
+  ...
+# Subtest: malformed state and invalid control inputs are normalized safely
+ok 129 - malformed state and invalid control inputs are normalized safely
+  ---
+  duration_ms: 0.233722
+  type: 'test'
+  ...
+# Subtest: resolved puzzles cannot award equipment repeatedly or be reset
+ok 130 - resolved puzzles cannot award equipment repeatedly or be reset
+  ---
+  duration_ms: 0.535617
+  type: 'test'
+  ...
+# Subtest: secret workshop locker requires both mechanisms and is claimable only once
+ok 131 - secret workshop locker requires both mechanisms and is claimable only once
+  ---
+  duration_ms: 8.471091
+  type: 'test'
+  ...
+# Subtest: engineering entry and return allowed in all five realities; invalid rooms rejected
+ok 132 - engineering entry and return allowed in all five realities; invalid rooms rejected
+  ---
+  duration_ms: 0.253532
+  type: 'test'
+  ...
+# Subtest: V1–V11 raw progress is compatible without any puzzle state fields
+ok 133 - V1–V11 raw progress is compatible without any puzzle state fields
+  ---
+  duration_ms: 0.417449
+  type: 'test'
+  ...
+# Subtest: all eight avatars preserve puzzle draft, hints and custom identity through JSON envelope
+ok 134 - all eight avatars preserve puzzle draft, hints and custom identity through JSON envelope
+  ---
+  duration_ms: 2.389473
+  type: 'test'
+  ...
+# Subtest: three independent fallback save slots retain distinct puzzle arrangements
+ok 135 - three independent fallback save slots retain distinct puzzle arrangements
+  ---
+  duration_ms: 1.440862
+  type: 'test'
+  ...
+# Subtest: safe recovery snapshot preserves unfinished puzzle progress and supports engineering checkpoint
+ok 136 - safe recovery snapshot preserves unfinished puzzle progress and supports engineering checkpoint
+  ---
+  duration_ms: 0.845996
+  type: 'test'
+  ...
+# Subtest: every new illustration and full/compact engineering environment exists
+ok 137 - every new illustration and full/compact engineering environment exists
+  ---
+  duration_ms: 0.775659
+  type: 'test'
+  ...
+# Subtest: new carriage renders in five realities across all four quality presets
+ok 138 - new carriage renders in five realities across all four quality presets
+  ---
+  duration_ms: 23.988595
+  type: 'test'
+  ...
+# Subtest: legacy mandatory progression still solves with untouched original prerequisites
+ok 139 - legacy mandatory progression still solves with untouched original prerequisites
+  ---
+  duration_ms: 0.287854
+  type: 'test'
+  ...
+# Subtest: UI binds station navigation, manual puzzle save, keyboard and pointer interaction
+ok 140 - UI binds station navigation, manual puzzle save, keyboard and pointer interaction
+  ---
+  duration_ms: 0.891093
+  type: 'test'
+  ...
+# Subtest: five distinct states, locked initial mirror, clock cannot trigger before story
+ok 141 - five distinct states, locked initial mirror, clock cannot trigger before story
+  ---
+  duration_ms: 1.902088
+  type: 'test'
+  ...
+# Subtest: repeated cycle preserves clues inventory and original midnight flag
+ok 142 - repeated cycle preserves clues inventory and original midnight flag
+  ---
+  duration_ms: 1.103603
+  type: 'test'
+  ...
+# Subtest: mirror selection validates target, rejects duplicate and does not reset legacy progress
+ok 143 - mirror selection validates target, rejects duplicate and does not reset legacy progress
+  ---
+  duration_ms: 0.261294
+  type: 'test'
+  ...
+# Subtest: ten optional puzzles have a reachable dependency order and reject wrong answers
+ok 144 - ten optional puzzles have a reachable dependency order and reject wrong answers
+  ---
+  duration_ms: 1.44
+  type: 'test'
+  ...
+# Subtest: wrong reality, wrong room and missing prerequisites block optional deductions
+ok 145 - wrong reality, wrong room and missing prerequisites block optional deductions
+  ---
+  duration_ms: 0.80916
+  type: 'test'
+  ...
+# Subtest: new portals reachable in all realities and return paths never lock
+ok 146 - new portals reachable in all realities and return paths never lock
+  ---
+  duration_ms: 1.666292
+  type: 'test'
+  ...
+# Subtest: realm-only evidence visibility and altered safe aisle bounds
+ok 147 - realm-only evidence visibility and altered safe aisle bounds
+  ---
+  duration_ms: 0.504921
+  type: 'test'
+  ...
+# Subtest: all eight avatars, custom names, outfits, and realm state restore
+ok 148 - all eight avatars, custom names, outfits, and realm state restore
+  ---
+  duration_ms: 1.597608
+  type: 'test'
+  ...
+# Subtest: legacy midnight checkpoint migrates without changing original progression
+ok 149 - legacy midnight checkpoint migrates without changing original progression
+  ---
+  duration_ms: 0.541947
+  type: 'test'
+  ...
+# Subtest: all 35 full and compact environment variants are present
+ok 150 - all 35 full and compact environment variants are present
+  ---
+  duration_ms: 1.696858
+  type: 'test'
+  ...
+# Subtest: all 140 realm/room/preset configurations draw expected artwork
+ok 151 - all 140 realm/room/preset configurations draw expected artwork
+  ---
+  duration_ms: 39.64593
+  type: 'test'
+  ...
+# Subtest: reality music uses five distinct existing soundtrack profiles
+ok 152 - reality music uses five distinct existing soundtrack profiles
+  ---
+  duration_ms: 0.303738
+  type: 'test'
+  ...
+# Subtest: cross-reality corroboration is gated and reflection shortcut only opens in reflection
+ok 153 - cross-reality corroboration is gated and reflection shortcut only opens in reflection
+  ---
+  duration_ms: 0.215715
+  type: 'test'
+  ...
+# Subtest: first midnight synchronises previously initialised reality state
+ok 154 - first midnight synchronises previously initialised reality state
+  ---
+  duration_ms: 0.13274
+  type: 'test'
+  ...
+# Subtest: V10 installation ID is random, anonymous and stable in the same local storage
+ok 155 - V10 installation ID is random, anonymous and stable in the same local storage
+  ---
+  duration_ms: 1.876108
+  type: 'test'
+  ...
+# Subtest: save envelopes preserve player progress and summary metadata
+ok 156 - save envelopes preserve player progress and summary metadata
+  ---
+  duration_ms: 0.702889
+  type: 'test'
+  ...
+# Subtest: save envelope validation accepts supported V10 and legacy V9 envelope schema
+ok 157 - save envelope validation accepts supported V10 and legacy V9 envelope schema
+  ---
+  duration_ms: 0.29796
+  type: 'test'
+  ...
+# Subtest: save validation rejects wrong format, missing arrays and invalid room positions
+ok 158 - save validation rejects wrong format, missing arrays and invalid room positions
+  ---
+  duration_ms: 0.155054
+  type: 'test'
+  ...
+# Subtest: save slots are restricted to three named slots
+ok 159 - save slots are restricted to three named slots
+  ---
+  duration_ms: 0.21887
+  type: 'test'
+  ...
+# Subtest: JSON export can be imported without losing the state
+ok 160 - JSON export can be imported without losing the state
+  ---
+  duration_ms: 0.468576
+  type: 'test'
+  ...
+# Subtest: JSON import rejects malformed JSON and incompatible records
+ok 161 - JSON import rejects malformed JSON and incompatible records
+  ---
+  duration_ms: 0.226692
+  type: 'test'
+  ...
+# Subtest: IndexedDB adapter writes, reads, lists and deletes three-slot records with a recovery copy
+ok 162 - IndexedDB adapter writes, reads, lists and deletes three-slot records with a recovery copy
+  ---
+  duration_ms: 1.562235
+  type: 'test'
+  ...
+# Subtest: legacy V1–V9 LocalStorage checkpoint migrates into a local V10 slot and recovery backup
+ok 163 - legacy V1–V9 LocalStorage checkpoint migrates into a local V10 slot and recovery backup
+  ---
+  duration_ms: 0.576489
+  type: 'test'
+  ...
+# Subtest: initial state and nearest item
+ok 164 - initial state and nearest item
+  ---
+  duration_ms: 1.509014
+  type: 'test'
+  ...
+# Subtest: three carriages traversable both ways
+ok 165 - three carriages traversable both ways
+  ---
+  duration_ms: 0.21902
+  type: 'test'
+  ...
+# Subtest: end boundaries clamp
+ok 166 - end boundaries clamp
+  ---
+  duration_ms: 0.088884
+  type: 'test'
+  ...
+# Subtest: case requires timetable and correct code
+ok 167 - case requires timetable and correct code
+  ---
+  duration_ms: 0.194513
+  type: 'test'
+  ...
+# Subtest: midnight requires 3 distinct conversations and evidence
+ok 168 - midnight requires 3 distinct conversations and evidence
+  ---
+  duration_ms: 0.214834
+  type: 'test'
+  ...
+# Subtest: complete chapter progression
+ok 169 - complete chapter progression
+  ---
+  duration_ms: 0.135925
+  type: 'test'
+  ...
+# Subtest: repeat solution is idempotent
+ok 170 - repeat solution is idempotent
+  ---
+  duration_ms: 0.164528
+  type: 'test'
+  ...
+# Subtest: invalid saves rejected; valid restores
+ok 171 - invalid saves rejected; valid restores
+  ---
+  duration_ms: 0.693456
+  type: 'test'
+  ...
+# Subtest: five original NPCs retain three prompts each; ten total identities and five puzzles
+ok 172 - five original NPCs retain three prompts each; ten total identities and five puzzles
+  ---
+  duration_ms: 0.295676
+  type: 'test'
+  ...
+# Subtest: V11 migrates legacy state without erasing inventory, avatar or clues
+ok 173 - V11 migrates legacy state without erasing inventory, avatar or clues
+  ---
+  duration_ms: 1.411819
+  type: 'test'
+  ...
+# Subtest: invalid survival inputs normalize safely including prototype names and out-of-range checkpoints
+ok 174 - invalid survival inputs normalize safely including prototype names and out-of-range checkpoints
+  ---
+  duration_ms: 0.193552
+  type: 'test'
+  ...
+# Subtest: difficulty changes sanity loss and nightmare is more punishing than story
+ok 175 - difficulty changes sanity loss and nightmare is more punishing than story
+  ---
+  duration_ms: 8.382527
+  type: 'test'
+  ...
+# Subtest: paused survival does not advance clocks or consume breath
+ok 176 - paused survival does not advance clocks or consume breath
+  ---
+  duration_ms: 0.506444
+  type: 'test'
+  ...
+# Subtest: quiet movement unlocks challenge once and breath holding drains then recovers
+ok 177 - quiet movement unlocks challenge once and breath holding drains then recovers
+  ---
+  duration_ms: 3.479726
+  type: 'test'
+  ...
+# Subtest: safe ward clears pursuit and permits recovery without freezing incapacitation
+ok 178 - safe ward clears pursuit and permits recovery without freezing incapacitation
+  ---
+  duration_ms: 0.580285
+  type: 'test'
+  ...
+# Subtest: rest is denied outside the safe ward
+ok 179 - rest is denied outside the safe ward
+  ---
+  duration_ms: 0.165479
+  type: 'test'
+  ...
+# Subtest: reassurance, medical supplies, battery and decoy behave consistently
+ok 180 - reassurance, medical supplies, battery and decoy behave consistently
+  ---
+  duration_ms: 0.282587
+  type: 'test'
+  ...
+# Subtest: boss mechanics require discovered weakness and three departure signals for Last Arrival
+ok 181 - boss mechanics require discovered weakness and three departure signals for Last Arrival
+  ---
+  duration_ms: 0.688318
+  type: 'test'
+  ...
+# Subtest: gradual awareness is not immediate pursuit
+ok 182 - gradual awareness is not immediate pursuit
+  ---
+  duration_ms: 0.689179
+  type: 'test'
+  ...
+# Subtest: flashlight retreat finishes instead of restarting every frame
+ok 183 - flashlight retreat finishes instead of restarting every frame
+  ---
+  duration_ms: 0.47782
+  type: 'test'
+  ...
+# Subtest: decoy redirects a visible enemy long enough to escape
+ok 184 - decoy redirects a visible enemy long enough to escape
+  ---
+  duration_ms: 0.292952
+  type: 'test'
+  ...
+# Subtest: adjacent carriage pursuit follows after a delay
+ok 185 - adjacent carriage pursuit follows after a delay
+  ---
+  duration_ms: 0.586354
+  type: 'test'
+  ...
+# Subtest: creatures may return even after all entities in the realm have been encountered
+ok 186 - creatures may return even after all entities in the realm have been encountered
+  ---
+  duration_ms: 0.256957
+  type: 'test'
+  ...
+# Subtest: danger snapshot preserves discoveries but moves to safe checkpoint and does not mutate source
+ok 187 - danger snapshot preserves discoveries but moves to safe checkpoint and does not mutate source
+  ---
+  duration_ms: 0.390298
+  type: 'test'
+  ...
+# Subtest: incapacitation recovery preserves discoveries and resets dangerous motion
+ok 188 - incapacitation recovery preserves discoveries and resets dangerous motion
+  ---
+  duration_ms: 0.177938
+  type: 'test'
+  ...
+# Subtest: all five medical reality assets exist and medical routes are reversible
+ok 189 - all five medical reality assets exist and medical routes are reversible
+  ---
+  duration_ms: 0.381355
+  type: 'test'
+  ...
+# Subtest: all fifteen entities have full, compact and portrait artwork
+ok 190 - all fifteen entities have full, compact and portrait artwork
+  ---
+  duration_ms: 0.411661
+  type: 'test'
+  ...
+# Subtest: all eight avatars round-trip through JSON save with survival state in medical ward
+ok 191 - all eight avatars round-trip through JSON save with survival state in medical ward
+  ---
+  duration_ms: 2.528552
+  type: 'test'
+  ...
+# Subtest: synchronous per-slot mirror survives a simulated reopen and keeps slots independent
+ok 192 - synchronous per-slot mirror survives a simulated reopen and keeps slots independent
+  ---
+  duration_ms: 0.469779
+  type: 'test'
+  ...
+# Subtest: legacy migration rejects malformed progress and preserves valid checkpoint data
+ok 193 - legacy migration rejects malformed progress and preserves valid checkpoint data
+  ---
+  duration_ms: 0.307534
+  type: 'test'
+  ...
+# Subtest: save validation rejects invalid types and unsupported state schema
+ok 194 - save validation rejects invalid types and unsupported state schema
+  ---
+  duration_ms: 0.106791
+  type: 'test'
+  ...
+# Subtest: UI keeps manual save, safe exit, controller breath and survival controls
+ok 195 - UI keeps manual save, safe exit, controller breath and survival controls
+  ---
+  duration_ms: 0.543039
+  type: 'test'
+  ...
+# Subtest: escaping through the search phase earns the escape challenge, not only direct retreat
+ok 196 - escaping through the search phase earns the escape challenge, not only direct retreat
+  ---
+  duration_ms: 0.190487
+  type: 'test'
+  ...
+# Subtest: simulated canvas rendering loads all eight carriage backgrounds in five realities and four presets
+ok 197 - simulated canvas rendering loads all eight carriage backgrounds in five realities and four presets
+  ---
+  duration_ms: 37.082456
+  type: 'test'
+  ...
+# Subtest: pause menu offers manual save, manage saves, safe menu return and save-before-exit
+ok 198 - pause menu offers manual save, manage saves, safe menu return and save-before-exit
+  ---
+  duration_ms: 1.469235
+  type: 'test'
+  ...
+# Subtest: main menu exposes Continue Journey and Manage Saves
+ok 199 - main menu exposes Continue Journey and Manage Saves
+  ---
+  duration_ms: 0.276797
+  type: 'test'
+  ...
+# Subtest: local player identifier is not sent to a server and profile remains browser-local
+ok 200 - local player identifier is not sent to a server and profile remains browser-local
+  ---
+  duration_ms: 2.311675
+  type: 'test'
+  ...
+# Subtest: canvas renderer draws the active V10 creature sprite when it shares the current carriage
+ok 201 - canvas renderer draws the active V10 creature sprite when it shares the current carriage
+  ---
+  duration_ms: 21.366252
+  type: 'test'
+  ...
+1..201
+# tests 201
+# suites 0
+# pass 201
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 628.480134

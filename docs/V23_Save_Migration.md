@@ -1,0 +1,7 @@
+# Midnight Express V23 — Save migration and backup
+
+Before upgrading, export each important V22 save using the built-in JSON export. Use the same browser and localhost origin to retain existing local data. The inherited IndexedDB/LocalStorage three-slot save system remains; V23 adds the `midnight-express-lifetime-v23` localStorage key. V23 attaches `progress23` only after initialization and does not replace prior campaign data. Stable legacy journey IDs are derived from slot metadata and player data; old completed V22 endings are evaluated for eligibility and migrated when valid. Missing statistics stay unknown.
+
+Backups contain the existing slot data plus optional `lifetime23`. Import validates and merges supported collections after the slot import succeeds. Unique achievement IDs and ending journey/ending IDs deduplicate updates. Slot deletion does not deliberately erase lifetime rewards. Ordinary chapter replay is isolated from lifetime updates; completed ending experimentation uses a cloned pre-ending snapshot and only records a newly completed eligible ending. Gallery replay is read-only. NG+ requires a separate destination or explicit overwrite; keep an exported backup of any replaced slot.
+
+Limitations: single-key profile writes and merge protection are not an atomic transaction across IndexedDB and localStorage. A browser crash between stores, multiple concurrent tabs, external tampering and quota failure are not fully verified. Physical-browser migration and persistence tests were blocked.

@@ -1,0 +1,9 @@
+http://127.0.0.1:4196/: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:4196/
+Call log:
+  - navigating to "http://127.0.0.1:4196/", waiting until "domcontentloaded"
+
+http://localhost:4196/game.html: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost:4196/game.html
+Call log:
+  - navigating to "http://localhost:4196/game.html", waiting until "domcontentloaded"
+
+Browser page errors: []

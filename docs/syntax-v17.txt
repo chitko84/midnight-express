@@ -1,0 +1,4 @@
+
+> midnight-express@17.0.0 check
+> node --check src/game.mjs && node --check src/save-system.mjs && node --check src/enemy-ai.mjs && node --check src/survival.mjs && node --check src/puzzles-v12.mjs && node --check src/campaign-v13.mjs && node --check src/campaign-v14.mjs && node --check src/campaign-v15.mjs && node --check src/campaign-v16.mjs && node --check src/campaign-v17.mjs
+

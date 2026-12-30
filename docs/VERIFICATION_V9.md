@@ -1,0 +1,18 @@
+# Midnight Express V9 — Midnight Cycle & Alternate Realities
+
+Base: V8.0.0. Release: 9.0.0. No runtime dependencies added. Original poster digest matches V8.
+
+## Verified
+- 95 automated tests passed, zero failed: 81 inherited and 14 new. The inherited room-count and avatar assignment source assertions were updated for the two new carriages and outfit selection; original progression tests retained.
+- Five reality states, initial story gate, repeated 180-second cycles, manual mirror switching, first-midnight synchronization, safe routes and reflection-only shortcut, alternate aisle bound, 10 optional deductions with 20 recoverable records across realities, prerequisite and incorrect-answer rejection, original checkpoint migration, all eight avatar/name/outfit preservation.
+- 140 simulated Canvas room/reality/preset configurations select the intended background; these are mock-context tests, not a GPU performance benchmark.
+- 25 new 7680 × 2560 full-resolution JPEG backgrounds and 25 1920 × 640 compact WebP variants; ten retained 7680 × 2560 original PNG backgrounds and corresponding compact assets. Total 35 environment variants. Three new original atmospheric entity PNGs.
+- 399 local HTTP checks returned 200; source syntax checks passed. See logs. HTTP delivery does not establish gameplay success.
+
+## Decisions and limitations
+- Procedural native-resolution artwork derived from V8 with new observation/mirror architecture and alternate decorative layers. Not a full handcrafted art overhaul; most old normal/corrupted art is unchanged. The original avatar frames are reused; optional outfit tint affects the full sprite, not a separately masked garment. Reflections are offset and animated using existing frames. Original cinematics are retained; new reality introductions use illustrated modal scenes, not full animated cutscenes.
+- Reality travel uses fixed story-gated routes, one reflection-specific shortcut and altered observation aisle bounds rather than wholly different architectural collision maps for all 35 scenes. The legacy midnight flag is intentionally persistent, so Rowan remains missing even when returning to the Ordinary visual reality. NPC changes are limited to contextual dialogue, posture and two optional NPC relocations, not fully independent identities and memories in every reality.
+- Ten optional puzzle deductions use two separate authored records across realities and multiple-choice conclusions with prerequisite gates. They are accessible via the reality journal, not additional cases integrated into the V8 corkboard. They create persistent knowledge, not a complete new chapter or ending. Some questions are straightforward reading comprehension rather than complex spatial or mechanical puzzles.
+- Three new entity silhouettes have atmospheric appearances and movement variations, not full enemy AI. Audio profiles select existing V5 original score tracks; no newly composed tracks or dedicated voice recordings in V9. Existing accessibility switches apply; the new reality effect toggle reduces transition overlay/shake/cues. Focus-based controller navigation retained; no physical controller tests.
+- Browser attempted using Chromium/Playwright: local navigation blocked by ERR_BLOCKED_BY_ADMINISTRATOR. No interactive end-to-end playtest or genuine gameplay screenshot claimed. Included previews are static art. Windows launcher, real mobile/controller behaviour, actual frame rates and playtime remain unverified. Core offline gameplay requires a local Node.js server. The 10-chapter 6–10-hour target remains future work.
+- V10 not started, awaiting approval.

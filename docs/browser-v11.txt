@@ -1,0 +1,5 @@
+Error Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:4191/game.html
+Call log:
+  - navigating to "http://127.0.0.1:4191/game.html", waiting until "load"
+
+Browser process exit: 0

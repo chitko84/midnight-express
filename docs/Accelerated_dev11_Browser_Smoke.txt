@@ -1,0 +1,5 @@
+Browser smoke test blocked: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost:4173/game.html
+Call log:
+  - navigating to "http://localhost:4173/game.html", waiting until "load"
+
+No interactive gameplay evidence.

@@ -1,0 +1,12 @@
+# Midnight Express V16 — Chapter IV: Behind the Reflection
+
+## Architecture and limitations
+
+- `src/campaign-v16.mjs`: versioned additive campaign state, evidence, choices, relationships, deductions, optional investigations, gates and portal destinations. `campaign16` requires completed Chapter III. Normalization validates supported identifiers and prevents unsupported completion states.
+- `src/puzzles-v12.mjs`: 12 new data-driven mechanisms, persistent detents, hints and prerequisites. The optical mechanism traces cardinal rays over a discrete grid. A=(2,2), B=(2,0), C=(5,0); source=(0,2), fixed elbow=(5,3), receptor=(8,3). Correct detents 1,1,2. Exhaustive test of 64 configurations found one valid solution. This is not continuous optics.
+- `src/game.mjs`: world-object interactions, campaign and case panels, entrance crossing, gated ceiling doorway, shared latch, optional reverse movement, three preparation/concealment encounters, delayed avatar mirror and chapter replay. Reflection history is transient. Saved data includes choices, latch transfer, reverse option, encounter flags and puzzle state.
+- `src/art-v7.mjs`: visual delayed avatar reflection and new environment selection; no physical ray-traced reflection rendering. The Doppelgänger uses the selected avatar and recent movement cues rather than a trained behavioural model.
+- `src/enemy-ai.mjs` / `src/survival.mjs`: three creature definitions and existing survival systems; portal-following behaviour for the Glassborn during its encounter, limited scripted preparations and concealment objectives. The Mirror Sovereign is an additional ambient entity, not a separate boss objective.
+- `src/save-system.mjs`: inherited local-only save architecture, additive campaign normalization and isolated replay. Export JSON before upgrading, retain browser and origin. No account, external analytics, paid APIs or remote database.
+- Five realities remain selectable through the reality journal in the new rooms outside danger. Automatic cycling is suppressed there to avoid interrupting puzzles. The room graph has authored alternate routes, not arbitrary geometry changes. The shared latch is one persistent cross-reality transfer, not a universal simulated object system.
+- The two new environments are generated directly onto 7680 × 2560 canvases with compact 1920 × 640 versions. Cinematic scenes are illustrated with basic CSS motion and glimmer; original synthesized audio and optional system narration are not recorded voice acting.

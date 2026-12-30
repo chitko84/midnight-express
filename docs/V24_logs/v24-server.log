@@ -1,0 +1,20 @@
+node:events:496
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use 127.0.0.1:4173
+[90m    at Server.setupListenHandle [as _listen2] (node:net:1939:16)[39m
+[90m    at listenInCluster (node:net:1996:12)[39m
+[90m    at node:net:2205:7[39m
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)[39m
+Emitted 'error' event on Server instance at:
+[90m    at emitErrorNT (node:net:1975:8)[39m
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)[39m {
+  code: [32m'EADDRINUSE'[39m,
+  errno: [33m-98[39m,
+  syscall: [32m'listen'[39m,
+  address: [32m'127.0.0.1'[39m,
+  port: [33m4173[39m
+}
+
+Node.js v22.16.0

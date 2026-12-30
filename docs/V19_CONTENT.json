@@ -1,0 +1,3552 @@
+{
+  "acts": [
+    [
+      "The Names They Removed",
+      "Recover the hidden ledger and authenticate its seal."
+    ],
+    [
+      "The Archive of Forgotten Lives",
+      "Follow the original recruitment trail."
+    ],
+    [
+      "Someone Else’s Identity",
+      "Recover the original registration and reconcile altered images."
+    ],
+    [
+      "The People We Once Knew",
+      "Map the passengers’ connections and compare Ward 05 memories."
+    ],
+    [
+      "Those Without Names",
+      "Protect authenticated evidence and survive the archive entities."
+    ],
+    [
+      "The Signature of Passenger 07",
+      "Reconstruct the original agreement and decide how to preserve the names."
+    ]
+  ],
+  "records": [
+    {
+      "id": "c19-ledger",
+      "r": 23,
+      "room": 23,
+      "x": 125,
+      "act": 0,
+      "title": "Hidden manifest",
+      "label": "Hidden manifest",
+      "text": "The loose ledger lists Rowan, Mara, Vale and Lena as selected referrals, not ticket purchasers.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-seal",
+      "r": 23,
+      "room": 23,
+      "x": 295,
+      "act": 0,
+      "title": "Registrar seal rubbing",
+      "label": "Registrar seal rubbing",
+      "text": "The original seal bears a locomotive, a key and a crescent, in that order.",
+      "person": "blackwood",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-index",
+      "r": 23,
+      "room": 23,
+      "x": 465,
+      "act": 0,
+      "title": "Index slip",
+      "label": "Index slip",
+      "text": "Archive shelf 4, drawer 0, folio 7 is the original index.",
+      "person": "blackwood",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-arrival",
+      "r": 23,
+      "room": 23,
+      "x": 635,
+      "act": 0,
+      "title": "Arrival carbon",
+      "label": "Arrival carbon",
+      "text": "The first station arrival is recorded as 23:57, before the stamped departure.",
+      "person": "bell",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-selection",
+      "r": 23,
+      "room": 23,
+      "x": 805,
+      "act": 0,
+      "title": "Selection circular",
+      "label": "Selection circular",
+      "text": "Referrals had to be approved before tickets could be printed.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-rowan-letter",
+      "r": 23,
+      "room": 23,
+      "x": 975,
+      "act": 0,
+      "title": "Rowan’s letter",
+      "label": "Rowan’s letter",
+      "text": "Rowan writes to Passenger 07: “You arranged the meeting, not the journey. I agreed to accompany you.”",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-meeting",
+      "r": 23,
+      "room": 23,
+      "x": 1145,
+      "act": 0,
+      "title": "Meeting room booking",
+      "label": "Meeting room booking",
+      "text": "The meeting room was reserved by Passenger 07 for Rowan and two witnesses before the railway closed.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-print",
+      "r": 23,
+      "room": 23,
+      "x": 1315,
+      "act": 0,
+      "title": "Ticket printer receipt",
+      "label": "Ticket printer receipt",
+      "text": "A paid printing invoice lists the railway as purchaser; individual passengers paid nothing.",
+      "person": "blackwood",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-mara",
+      "r": 23,
+      "room": 23,
+      "x": 125,
+      "act": 1,
+      "title": "Mara’s first report",
+      "label": "Mara’s first report",
+      "text": "Mara investigated Rowan before the original departure; the railway returned her report unopened.",
+      "person": "mara",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-rowan-report",
+      "r": 23,
+      "room": 23,
+      "x": 295,
+      "act": 1,
+      "title": "Rowan witness statement",
+      "label": "Rowan witness statement",
+      "text": "Rowan gave Mara a copy of the selection circular before boarding.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-vale",
+      "r": 23,
+      "room": 23,
+      "x": 465,
+      "act": 1,
+      "title": "Vale laboratory notebook",
+      "label": "Vale laboratory notebook",
+      "text": "Vale lent Celeste the master clock for measuring memory intervals.",
+      "person": "vale",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-celeste",
+      "r": 23,
+      "room": 23,
+      "x": 635,
+      "act": 1,
+      "title": "Celeste research receipt",
+      "label": "Celeste research receipt",
+      "text": "Celeste signed for Vale’s clock and returned it with a stopped hand.",
+      "person": "celeste",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-lena",
+      "r": 23,
+      "room": 23,
+      "x": 805,
+      "act": 1,
+      "title": "Lena’s school photograph",
+      "label": "Lena’s school photograph",
+      "text": "A woman beside Lena wears the same staff badge as the Ward 05 intake nurse.",
+      "person": "lena",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-nurse",
+      "r": 23,
+      "room": 23,
+      "x": 975,
+      "act": 1,
+      "title": "Staff badge register",
+      "label": "Staff badge register",
+      "text": "Badge 05 belonged to Eleanor Whitlock, who escorted Lena to the station.",
+      "person": "eleanor",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-alias",
+      "r": 23,
+      "room": 23,
+      "x": 780,
+      "act": 0,
+      "title": "Alias index",
+      "label": "Alias index",
+      "text": "The approved alias for Rowan is R. Hale; the original folio says Rowan Hale.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-camera",
+      "r": 23,
+      "room": 23,
+      "x": 670,
+      "act": 1,
+      "title": "Camera calibration slip",
+      "label": "Camera calibration slip",
+      "text": "The plate must be placed portrait, date, then seal from left to right.",
+      "person": "finch",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-photo-left",
+      "r": 23,
+      "room": 23,
+      "x": 780,
+      "act": 1,
+      "title": "Photograph left fragment",
+      "label": "Photograph left fragment",
+      "text": "Rowan’s sleeve meets a blue cuff at the centre seam; the date sits at the lower right.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-photo-right",
+      "r": 23,
+      "room": 23,
+      "x": 230,
+      "act": 1,
+      "title": "Photograph right fragment",
+      "label": "Photograph right fragment",
+      "text": "The blue cuff belongs to Passenger 07; the seal is printed below the date.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-signature",
+      "r": 23,
+      "room": 23,
+      "x": 780,
+      "act": 1,
+      "title": "Signature specimen",
+      "label": "Signature specimen",
+      "text": "The genuine signature has an open loop, a double underline, and a left-facing terminal stroke.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-forgery",
+      "r": 23,
+      "room": 23,
+      "x": 1220,
+      "act": 1,
+      "title": "Altered signature",
+      "label": "Altered signature",
+      "text": "The revised signature has a closed loop and a single underline. Its stamp date is later.",
+      "person": "finch",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "disputed"
+    },
+    {
+      "id": "c19-ticket",
+      "r": 23,
+      "room": 23,
+      "x": 1000,
+      "act": 1,
+      "title": "Unregistered ticket",
+      "label": "Unregistered ticket",
+      "text": "The blank name ticket carries serial 0713; no matching registration exists.",
+      "person": "unregistered",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-counterfoil",
+      "r": 23,
+      "room": 23,
+      "x": 780,
+      "act": 1,
+      "title": "Counterfoil 0713",
+      "label": "Counterfoil 0713",
+      "text": "The counterfoil was issued to a witness, not a passenger, before the journey.",
+      "person": "unregistered",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-register",
+      "r": 24,
+      "room": 24,
+      "x": 1145,
+      "act": 2,
+      "title": "Original registration plate",
+      "label": "Original registration plate",
+      "text": "The plate identifies Passenger 07 as a witness to the selection procedure.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Past",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-amendment",
+      "r": 24,
+      "room": 24,
+      "x": 1315,
+      "act": 2,
+      "title": "Future amendment",
+      "label": "Future amendment",
+      "text": "The witness field was replaced by passenger after the Ward 05 transfer.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Future",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "disputed"
+    },
+    {
+      "id": "c19-ward",
+      "r": 24,
+      "room": 24,
+      "x": 125,
+      "act": 3,
+      "title": "Ward 05 observation copy",
+      "label": "Ward 05 observation copy",
+      "text": "The observation file records a meeting with Rowan before memory alteration.",
+      "person": "celeste",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-resonance",
+      "r": 24,
+      "room": 24,
+      "x": 295,
+      "act": 3,
+      "title": "Resonance trace transcript",
+      "label": "Resonance trace transcript",
+      "text": "The recovered identity memory contains the same two voices as the observation recording.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-evelyn",
+      "r": 24,
+      "room": 24,
+      "x": 465,
+      "act": 3,
+      "title": "Evelyn mirror note",
+      "label": "Evelyn mirror note",
+      "text": "The mirror keeper saved a copy of the witness list before the originals were altered.",
+      "person": "evelyn",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-copy",
+      "r": 24,
+      "room": 24,
+      "x": 635,
+      "act": 3,
+      "title": "Independent witness copy",
+      "label": "Independent witness copy",
+      "text": "A separate carbon lists Passenger 07 and Rowan together at the intake interview.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-agreement",
+      "r": 24,
+      "room": 24,
+      "x": 805,
+      "act": 3,
+      "title": "Meeting agreement",
+      "label": "Meeting agreement",
+      "text": "Rowan would accompany Passenger 07 only if the witness list remained intact.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-consent",
+      "r": 24,
+      "room": 24,
+      "x": 975,
+      "act": 3,
+      "title": "Consent draft",
+      "label": "Consent draft",
+      "text": "The draft allows suppression of one memory, not wholesale removal of passenger identities.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-timeline",
+      "r": 24,
+      "room": 24,
+      "x": 1145,
+      "act": 3,
+      "title": "Chronology strip",
+      "label": "Chronology strip",
+      "text": "Selection preceded meeting, meeting preceded transfer, transfer preceded departure.",
+      "person": "hargreaves",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-transfer",
+      "r": 24,
+      "room": 24,
+      "x": 1315,
+      "act": 3,
+      "title": "Transfer receipt",
+      "label": "Transfer receipt",
+      "text": "Ward 05 transferred records, not bodies, to the archive before departure.",
+      "person": "celeste",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-false",
+      "r": 24,
+      "room": 24,
+      "x": 890,
+      "act": 2,
+      "title": "False witness statement",
+      "label": "False witness statement",
+      "text": "A visitor claiming to be Rowan says seat 09. His genuine ticket assigned seat 13.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "disputed"
+    },
+    {
+      "id": "c19-true",
+      "r": 24,
+      "room": 24,
+      "x": 560,
+      "act": 2,
+      "title": "Verified seat record",
+      "label": "Verified seat record",
+      "text": "Rowan’s original reservation assigns seat 13; the independent carbon confirms it.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-duplicate",
+      "r": 25,
+      "room": 25,
+      "x": 465,
+      "act": 4,
+      "title": "Duplicate archive inventory",
+      "label": "Duplicate archive inventory",
+      "text": "The original seal and carbon are stored in a locked backup drawer.",
+      "person": "finch",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-eraser",
+      "r": 25,
+      "room": 25,
+      "x": 635,
+      "act": 4,
+      "title": "Erasure notice",
+      "label": "Erasure notice",
+      "text": "An unsigned instruction orders destruction of the only original, leaving no backup.",
+      "person": "blackwood",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "disputed"
+    },
+    {
+      "id": "c19-voice",
+      "r": 25,
+      "room": 25,
+      "x": 805,
+      "act": 4,
+      "title": "Witness voice transcript",
+      "label": "Witness voice transcript",
+      "text": "The authentic voice remembers a promise, not the departure time.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-nameless",
+      "r": 25,
+      "room": 25,
+      "x": 975,
+      "act": 4,
+      "title": "Impostor transcript",
+      "label": "Impostor transcript",
+      "text": "The false witness repeats the departure time but cannot identify the promise.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "disputed"
+    },
+    {
+      "id": "c19-relay",
+      "r": 25,
+      "room": 25,
+      "x": 1145,
+      "act": 4,
+      "title": "Vault safety notice",
+      "label": "Vault safety notice",
+      "text": "Before opening the vault, engage isolation and grounding; keep the alarm feed off.",
+      "person": "blackwood",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-keeper",
+      "r": 25,
+      "room": 25,
+      "x": 1315,
+      "act": 4,
+      "title": "Vault inventory",
+      "label": "Vault inventory",
+      "text": "The keeper guards the unaltered manifest, its seal and the independent carbon.",
+      "person": "blackwood",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-vault",
+      "r": 25,
+      "room": 25,
+      "x": 125,
+      "act": 5,
+      "title": "Original manifest",
+      "label": "Original manifest",
+      "text": "The original manifest shows every referral came through a single witness list.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-authorization",
+      "r": 25,
+      "room": 25,
+      "x": 295,
+      "act": 5,
+      "title": "Authorization sheet",
+      "label": "Authorization sheet",
+      "text": "The signature resembles Passenger 07’s specimen, but the scope line was replaced.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "disputed"
+    },
+    {
+      "id": "c19-scope",
+      "r": 25,
+      "room": 25,
+      "x": 465,
+      "act": 5,
+      "title": "Unaltered scope carbon",
+      "label": "Unaltered scope carbon",
+      "text": "The original scope permits forgetting the meeting only. It forbids erasing other people.",
+      "person": "finch",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-witness",
+      "r": 25,
+      "room": 25,
+      "x": 635,
+      "act": 5,
+      "title": "Witness certification",
+      "label": "Witness certification",
+      "text": "The second signature belongs to Rowan; he witnessed the limited consent.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-last",
+      "r": 25,
+      "room": 25,
+      "x": 805,
+      "act": 5,
+      "title": "Final sealed instruction",
+      "label": "Final sealed instruction",
+      "text": "The final instruction says “Do not remember them.” Its reverse reads “until the names are safe.”",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-decision",
+      "r": 25,
+      "room": 25,
+      "x": 975,
+      "act": 5,
+      "title": "Preservation memorandum",
+      "label": "Preservation memorandum",
+      "text": "The archive offers three choices: preserve privately, publish names, or challenge the authorization.",
+      "person": "hargreaves",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-sequence",
+      "r": 25,
+      "room": 25,
+      "x": 1145,
+      "act": 5,
+      "title": "Seal restoration plan",
+      "label": "Seal restoration plan",
+      "text": "Restore the original, authenticate its carbon, secure the witness list, then close the vault.",
+      "person": "blackwood",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-proof",
+      "r": 25,
+      "room": 25,
+      "x": 1315,
+      "act": 5,
+      "title": "Original approval stamp",
+      "label": "Original approval stamp",
+      "text": "The approval stamp matches Ward 05’s transfer receipt, but not the revised authorization.",
+      "person": "celeste",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-family",
+      "r": 23,
+      "room": 23,
+      "x": 190,
+      "act": 0,
+      "title": "Rowan family letter",
+      "label": "Rowan family letter",
+      "text": "Rowan kept a family address inside the meeting envelope.",
+      "person": "rowan",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-first-report",
+      "r": 23,
+      "room": 23,
+      "x": 890,
+      "act": 0,
+      "title": "Mara’s private notebook",
+      "label": "Mara’s private notebook",
+      "text": "Her first inquiry was filed before any disappearance was announced.",
+      "person": "mara",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-research",
+      "r": 23,
+      "room": 23,
+      "x": 190,
+      "act": 1,
+      "title": "Vale’s private research",
+      "label": "Vale’s private research",
+      "text": "The clock was loaned to test recall, not to run a train.",
+      "person": "vale",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-child-photo",
+      "r": 23,
+      "room": 23,
+      "x": 890,
+      "act": 1,
+      "title": "Lena’s missing photograph",
+      "label": "Lena’s missing photograph",
+      "text": "Lena drew a second adult outside the station gate.",
+      "person": "lena",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-private",
+      "r": 24,
+      "room": 24,
+      "x": 190,
+      "act": 2,
+      "title": "Celeste’s private correspondence",
+      "label": "Celeste’s private correspondence",
+      "text": "Celeste refused permission to widen the scope of the procedure.",
+      "person": "celeste",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-carbon",
+      "r": 24,
+      "room": 24,
+      "x": 890,
+      "act": 2,
+      "title": "Registrar’s extra carbon",
+      "label": "Registrar’s extra carbon",
+      "text": "A spare duplicate escaped the destruction order.",
+      "person": "blackwood",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-nameless-letter",
+      "r": 24,
+      "room": 24,
+      "x": 190,
+      "act": 3,
+      "title": "Unregistered traveller’s letter",
+      "label": "Unregistered traveller’s letter",
+      "text": "The witness chose to travel without an assigned identity.",
+      "person": "unregistered",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-invoice",
+      "r": 24,
+      "room": 24,
+      "x": 890,
+      "act": 3,
+      "title": "Unpaid invoice",
+      "label": "Unpaid invoice",
+      "text": "The selection committee paid the printer directly.",
+      "person": "finch",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-personal",
+      "r": 25,
+      "room": 25,
+      "x": 190,
+      "act": 4,
+      "title": "Passenger 07’s private note",
+      "label": "Passenger 07’s private note",
+      "text": "The author asks that the witness list be protected even from their future self.",
+      "person": "passenger07",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    },
+    {
+      "id": "c19-ink",
+      "r": 25,
+      "room": 25,
+      "x": 890,
+      "act": 4,
+      "title": "Names beneath the ink",
+      "label": "Names beneath the ink",
+      "text": "A light rubbing restores two crossed-out witness names.",
+      "person": "hargreaves",
+      "reality": "ordinary",
+      "era": "Present",
+      "kind": "v19",
+      "record19": true,
+      "optional": true,
+      "reliability": "documented"
+    }
+  ],
+  "topics": {
+    "blackwood19": [
+      {
+        "id": "blackwood19-0",
+        "act": 0,
+        "title": "Why keep the ledger?",
+        "prompt": "If the last copy burns, the railway can say nobody boarded.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The ledger must remain available to those it names."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I will lock it until the witnesses can consent."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-1",
+        "act": 1,
+        "title": "Who ordered the erasure?",
+        "prompt": "The instruction came without a countersignature. I refused to certify it.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Then preserve the refusal with the order."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I will not give you a name I cannot prove."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-2",
+        "act": 2,
+        "title": "What did I authorize?",
+        "prompt": "Your mark appears on a draft, not the final scope.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "We must compare both documents."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The mark is not enough to establish consent."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-3",
+        "act": 3,
+        "title": "What do you fear?",
+        "prompt": "That a person becomes a file number and nobody objects.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "A protected witness list may prevent that."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Do not publish names before asking them."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-4",
+        "act": 4,
+        "title": "Will you testify?",
+        "prompt": "I will testify to the dates and seals. Nothing beyond them.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "That is sufficient for an honest inquiry."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I will not repeat a rumour as evidence."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-5",
+        "act": 0,
+        "title": "Discuss hidden manifest",
+        "prompt": "The loose ledger lists Rowan, Mara, Vale and Lena as selected referrals, not ticket purchasers.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "A registrar does not own the people in his ledger. The loose ledger lists Rowan, Mara, Vale and Lena as selected referrals, not ticket purchasers."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I can certify the paper, not the motives of its author."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-6",
+        "act": 0,
+        "title": "Discuss registrar seal rubbing",
+        "prompt": "The original seal bears a locomotive, a key and a crescent, in that order.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "A registrar does not own the people in his ledger. The original seal bears a locomotive, a key and a crescent, in that order."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I can certify the paper, not the motives of its author."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-7",
+        "act": 0,
+        "title": "Discuss index slip",
+        "prompt": "Archive shelf 4, drawer 0, folio 7 is the original index.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "A registrar does not own the people in his ledger. Archive shelf 4, drawer 0, folio 7 is the original index."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I can certify the paper, not the motives of its author."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-8",
+        "act": 0,
+        "title": "Discuss arrival carbon",
+        "prompt": "The first station arrival is recorded as 23:57, before the stamped departure.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "A registrar does not own the people in his ledger. The first station arrival is recorded as 23:57, before the stamped departure."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I can certify the paper, not the motives of its author."
+          }
+        ]
+      },
+      {
+        "id": "blackwood19-9",
+        "act": 0,
+        "title": "Discuss selection circular",
+        "prompt": "Referrals had to be approved before tickets could be printed.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "A registrar does not own the people in his ledger. Referrals had to be approved before tickets could be printed."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I can certify the paper, not the motives of its author."
+          }
+        ]
+      }
+    ],
+    "finch19": [
+      {
+        "id": "finch19-0",
+        "act": 0,
+        "title": "Why hide copies?",
+        "prompt": "The destruction order reached my desk before the revised register.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "I hid the carbon behind the camera plates."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I will show you the drawer, not a suspect."
+          }
+        ]
+      },
+      {
+        "id": "finch19-1",
+        "act": 1,
+        "title": "What is a true signature?",
+        "prompt": "A signature can be copied, but its sequence of strokes leaves pressure.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Compare the specimen with the altered sheet."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "A copied mark alone cannot establish intent."
+          }
+        ]
+      },
+      {
+        "id": "finch19-2",
+        "act": 2,
+        "title": "The blank ticket",
+        "prompt": "A witness was allowed to travel without a name.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The counterfoil preserves that exception."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Do not mistake anonymity for guilt."
+          }
+        ]
+      },
+      {
+        "id": "finch19-3",
+        "act": 3,
+        "title": "What happened to the photograph?",
+        "prompt": "The centre seam was cut deliberately.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Align the sleeves before interpreting the faces."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The plate date matters more than the new caption."
+          }
+        ]
+      },
+      {
+        "id": "finch19-4",
+        "act": 4,
+        "title": "Can the register be repaired?",
+        "prompt": "The original plate still exists in the Past.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Recover it before comparing the Future amendment."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Never destroy a disputed version."
+          }
+        ]
+      },
+      {
+        "id": "finch19-5",
+        "act": 0,
+        "title": "Discuss rowan’s letter",
+        "prompt": "Rowan writes to Passenger 07: “You arranged the meeting, not the journey. I agreed to accompany you.”",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I kept the second copy because someone wanted the first destroyed. Rowan writes to Passenger 07: “You arranged the meeting, not the journey. I agreed to accompany you.”"
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Look at the pressure marks. They survive a change of ink."
+          }
+        ]
+      },
+      {
+        "id": "finch19-6",
+        "act": 0,
+        "title": "Discuss meeting room booking",
+        "prompt": "The meeting room was reserved by Passenger 07 for Rowan and two witnesses before the railway closed.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I kept the second copy because someone wanted the first destroyed. The meeting room was reserved by Passenger 07 for Rowan and two witnesses before the railway closed."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Look at the pressure marks. They survive a change of ink."
+          }
+        ]
+      },
+      {
+        "id": "finch19-7",
+        "act": 0,
+        "title": "Discuss ticket printer receipt",
+        "prompt": "A paid printing invoice lists the railway as purchaser; individual passengers paid nothing.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I kept the second copy because someone wanted the first destroyed. A paid printing invoice lists the railway as purchaser; individual passengers paid nothing."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Look at the pressure marks. They survive a change of ink."
+          }
+        ]
+      },
+      {
+        "id": "finch19-8",
+        "act": 1,
+        "title": "Discuss mara’s first report",
+        "prompt": "Mara investigated Rowan before the original departure; the railway returned her report unopened.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I kept the second copy because someone wanted the first destroyed. Mara investigated Rowan before the original departure; the railway returned her report unopened."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Look at the pressure marks. They survive a change of ink."
+          }
+        ]
+      },
+      {
+        "id": "finch19-9",
+        "act": 1,
+        "title": "Discuss rowan witness statement",
+        "prompt": "Rowan gave Mara a copy of the selection circular before boarding.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I kept the second copy because someone wanted the first destroyed. Rowan gave Mara a copy of the selection circular before boarding."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Look at the pressure marks. They survive a change of ink."
+          }
+        ]
+      }
+    ],
+    "hargreaves19": [
+      {
+        "id": "hargreaves19-0",
+        "act": 0,
+        "title": "Why investigate?",
+        "prompt": "The police file named a timetable error, but no passenger receipts existed.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Start with the invoice and the selection circular."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The missing receipts are not proof by themselves."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-1",
+        "act": 1,
+        "title": "The missing family",
+        "prompt": "Every family received a different explanation.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "We must compare the letters independently."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I cannot promise a single explanation."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-2",
+        "act": 2,
+        "title": "Who benefits?",
+        "prompt": "Someone wanted the witness list to become a passenger list.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Find the scope carbon and the witness mark."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Do not accuse a person until the records agree."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-3",
+        "act": 3,
+        "title": "Public or private?",
+        "prompt": "Publication may expose the people we mean to protect.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "A private copy protects them but can be hidden again."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The choice belongs to the player, not to me."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-4",
+        "act": 4,
+        "title": "What next?",
+        "prompt": "The vault contains the authority, not the reason for it.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Recover the scope and preserve the doubt."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The next chapter must explain the motive."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-5",
+        "act": 1,
+        "title": "Discuss vale laboratory notebook",
+        "prompt": "Vale lent Celeste the master clock for measuring memory intervals.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I follow the chain of custody, not the most convincing voice. Vale lent Celeste the master clock for measuring memory intervals."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A contradiction is a lead, not a verdict."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-6",
+        "act": 1,
+        "title": "Discuss celeste research receipt",
+        "prompt": "Celeste signed for Vale’s clock and returned it with a stopped hand.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I follow the chain of custody, not the most convincing voice. Celeste signed for Vale’s clock and returned it with a stopped hand."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A contradiction is a lead, not a verdict."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-7",
+        "act": 1,
+        "title": "Discuss lena’s school photograph",
+        "prompt": "A woman beside Lena wears the same staff badge as the Ward 05 intake nurse.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I follow the chain of custody, not the most convincing voice. A woman beside Lena wears the same staff badge as the Ward 05 intake nurse."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A contradiction is a lead, not a verdict."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-8",
+        "act": 1,
+        "title": "Discuss staff badge register",
+        "prompt": "Badge 05 belonged to Eleanor Whitlock, who escorted Lena to the station.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I follow the chain of custody, not the most convincing voice. Badge 05 belonged to Eleanor Whitlock, who escorted Lena to the station."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A contradiction is a lead, not a verdict."
+          }
+        ]
+      },
+      {
+        "id": "hargreaves19-9",
+        "act": 1,
+        "title": "Discuss alias index",
+        "prompt": "The approved alias for Rowan is R. Hale; the original folio says Rowan Hale.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I follow the chain of custody, not the most convincing voice. The approved alias for Rowan is R. Hale; the original folio says Rowan Hale."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A contradiction is a lead, not a verdict."
+          }
+        ]
+      }
+    ],
+    "unregistered19": [
+      {
+        "id": "unregistered19-0",
+        "act": 0,
+        "title": "Why no name?",
+        "prompt": "I was a witness. I chose not to be entered as a passenger.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Keep my statement without inventing an identity."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Ask me what I saw, not what I am called."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-1",
+        "act": 1,
+        "title": "Did you know me?",
+        "prompt": "You promised Rowan the list would survive.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "That promise predates the ticket."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I cannot say why you later forgot it."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-2",
+        "act": 2,
+        "title": "Do you remember Ward 05?",
+        "prompt": "I waited outside the observation room.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "I heard two voices, then a bell."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I did not see the treatment."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-3",
+        "act": 3,
+        "title": "Will you be named?",
+        "prompt": "Only if I choose to be.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Protecting a witness can be an act of trust."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "An archive is not entitled to my identity."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-4",
+        "act": 4,
+        "title": "What is the impostor?",
+        "prompt": "It remembers my ticket but not my refusal.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Ask why I declined the register."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "A correct serial can still belong to a false witness."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-5",
+        "act": 1,
+        "title": "Discuss camera calibration slip",
+        "prompt": "The plate must be placed portrait, date, then seal from left to right.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "They asked me for a name; I offered a statement instead. The plate must be placed portrait, date, then seal from left to right."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I will not let a blank field become an accusation."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-6",
+        "act": 2,
+        "title": "Discuss photograph left fragment",
+        "prompt": "Rowan’s sleeve meets a blue cuff at the centre seam; the date sits at the lower right.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "They asked me for a name; I offered a statement instead. Rowan’s sleeve meets a blue cuff at the centre seam; the date sits at the lower right."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I will not let a blank field become an accusation."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-7",
+        "act": 2,
+        "title": "Discuss photograph right fragment",
+        "prompt": "The blue cuff belongs to Passenger 07; the seal is printed below the date.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "They asked me for a name; I offered a statement instead. The blue cuff belongs to Passenger 07; the seal is printed below the date."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I will not let a blank field become an accusation."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-8",
+        "act": 2,
+        "title": "Discuss signature specimen",
+        "prompt": "The genuine signature has an open loop, a double underline, and a left-facing terminal stroke.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "They asked me for a name; I offered a statement instead. The genuine signature has an open loop, a double underline, and a left-facing terminal stroke."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I will not let a blank field become an accusation."
+          }
+        ]
+      },
+      {
+        "id": "unregistered19-9",
+        "act": 2,
+        "title": "Discuss altered signature",
+        "prompt": "The revised signature has a closed loop and a single underline. Its stamp date is later.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "They asked me for a name; I offered a statement instead. The revised signature has a closed loop and a single underline. Its stamp date is later."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I will not let a blank field become an accusation."
+          }
+        ]
+      }
+    ],
+    "rowan19": [
+      {
+        "id": "rowan19-0",
+        "act": 0,
+        "title": "Our meeting",
+        "prompt": "You arranged a meeting to keep the list safe. I agreed to attend.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "I did not agree to forget the other witnesses."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The copy still records the limit."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-1",
+        "act": 1,
+        "title": "The promise",
+        "prompt": "You promised to keep my name if I disappeared.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "That promise matters more than a new reservation."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I cannot ask you to remember what you never saw."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-2",
+        "act": 2,
+        "title": "Why travel?",
+        "prompt": "I boarded to accompany you, not to find a destination.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The letter is my proof, if you need it."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I am frightened that the letter is all that remains."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-3",
+        "act": 3,
+        "title": "The other Rowan",
+        "prompt": "He remembers arriving, but I remember waiting.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Compare the moments rather than choosing a favourite."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "We may both be telling the truth about different times."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-4",
+        "act": 4,
+        "title": "Would you forgive me?",
+        "prompt": "I can forgive a choice I understand.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "I cannot forgive a missing explanation."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Find the original scope before asking me."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-5",
+        "act": 2,
+        "title": "Discuss unregistered ticket",
+        "prompt": "The blank name ticket carries serial 0713; no matching registration exists.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "You asked me to stay. I remember that much. The blank name ticket carries serial 0713; no matching registration exists."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Please do not let the railway turn our promise into a transaction."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-6",
+        "act": 2,
+        "title": "Discuss counterfoil 0713",
+        "prompt": "The counterfoil was issued to a witness, not a passenger, before the journey.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "You asked me to stay. I remember that much. The counterfoil was issued to a witness, not a passenger, before the journey."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Please do not let the railway turn our promise into a transaction."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-7",
+        "act": 2,
+        "title": "Discuss original registration plate",
+        "prompt": "The plate identifies Passenger 07 as a witness to the selection procedure.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "You asked me to stay. I remember that much. The plate identifies Passenger 07 as a witness to the selection procedure."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Please do not let the railway turn our promise into a transaction."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-8",
+        "act": 2,
+        "title": "Discuss future amendment",
+        "prompt": "The witness field was replaced by passenger after the Ward 05 transfer.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "You asked me to stay. I remember that much. The witness field was replaced by passenger after the Ward 05 transfer."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Please do not let the railway turn our promise into a transaction."
+          }
+        ]
+      },
+      {
+        "id": "rowan19-9",
+        "act": 3,
+        "title": "Discuss ward 05 observation copy",
+        "prompt": "The observation file records a meeting with Rowan before memory alteration.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "You asked me to stay. I remember that much. The observation file records a meeting with Rowan before memory alteration."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Please do not let the railway turn our promise into a transaction."
+          }
+        ]
+      }
+    ],
+    "mara19": [
+      {
+        "id": "mara19-0",
+        "act": 0,
+        "title": "The first report",
+        "prompt": "I was investigating the selection circular, not a missing train.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Rowan gave me a copy before boarding."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I should have asked who paid the printer."
+          }
+        ]
+      },
+      {
+        "id": "mara19-1",
+        "act": 1,
+        "title": "My failure",
+        "prompt": "I allowed the railway to return the report unopened.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "I will not let the next copy disappear."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I cannot guarantee every witness is honest."
+          }
+        ]
+      },
+      {
+        "id": "mara19-2",
+        "act": 2,
+        "title": "The case",
+        "prompt": "The file is about people, not a timetable.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Make a chain of independent documents."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "An attractive theory is not evidence."
+          }
+        ]
+      },
+      {
+        "id": "mara19-3",
+        "act": 3,
+        "title": "A companion",
+        "prompt": "I can identify a false stamp if you show me the specimen.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Bring me two independent records."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I will not solve the case without you."
+          }
+        ]
+      },
+      {
+        "id": "mara19-4",
+        "act": 4,
+        "title": "Protect the witness",
+        "prompt": "I have seen disclosure harm a witness before.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Preserve their statement without forcing a name."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Challenge a forged record without exposing its owner."
+          }
+        ]
+      },
+      {
+        "id": "mara19-5",
+        "act": 3,
+        "title": "Discuss resonance trace transcript",
+        "prompt": "The recovered identity memory contains the same two voices as the observation recording.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I filed the report before anyone admitted there was a case. The recovered identity memory contains the same two voices as the observation recording."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I need a witness who can be challenged."
+          }
+        ]
+      },
+      {
+        "id": "mara19-6",
+        "act": 3,
+        "title": "Discuss evelyn mirror note",
+        "prompt": "The mirror keeper saved a copy of the witness list before the originals were altered.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I filed the report before anyone admitted there was a case. The mirror keeper saved a copy of the witness list before the originals were altered."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I need a witness who can be challenged."
+          }
+        ]
+      },
+      {
+        "id": "mara19-7",
+        "act": 3,
+        "title": "Discuss independent witness copy",
+        "prompt": "A separate carbon lists Passenger 07 and Rowan together at the intake interview.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I filed the report before anyone admitted there was a case. A separate carbon lists Passenger 07 and Rowan together at the intake interview."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I need a witness who can be challenged."
+          }
+        ]
+      },
+      {
+        "id": "mara19-8",
+        "act": 3,
+        "title": "Discuss meeting agreement",
+        "prompt": "Rowan would accompany Passenger 07 only if the witness list remained intact.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I filed the report before anyone admitted there was a case. Rowan would accompany Passenger 07 only if the witness list remained intact."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I need a witness who can be challenged."
+          }
+        ]
+      },
+      {
+        "id": "mara19-9",
+        "act": 3,
+        "title": "Discuss consent draft",
+        "prompt": "The draft allows suppression of one memory, not wholesale removal of passenger identities.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I filed the report before anyone admitted there was a case. The draft allows suppression of one memory, not wholesale removal of passenger identities."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "I need a witness who can be challenged."
+          }
+        ]
+      }
+    ],
+    "vale19": [
+      {
+        "id": "vale19-0",
+        "act": 0,
+        "title": "The clock",
+        "prompt": "I lent Celeste a clock to measure recall intervals.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The receipt establishes the loan."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "It does not establish permission for erasure."
+          }
+        ]
+      },
+      {
+        "id": "vale19-1",
+        "act": 1,
+        "title": "My wife",
+        "prompt": "The watch was hers before it was a research instrument.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "I fear I treated memory as something measurable only."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The record will not tell you how that felt."
+          }
+        ]
+      },
+      {
+        "id": "vale19-2",
+        "act": 2,
+        "title": "The discrepancy",
+        "prompt": "The timing of the transfer predates the departure.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The clock report and receipt agree on that."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The revised manifest contradicts both."
+          }
+        ]
+      },
+      {
+        "id": "vale19-3",
+        "act": 3,
+        "title": "What was selected?",
+        "prompt": "The circular selects people who could corroborate an event.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "They were witnesses, not random travellers."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I do not know who finalised the list."
+          }
+        ]
+      },
+      {
+        "id": "vale19-4",
+        "act": 4,
+        "title": "Will you help?",
+        "prompt": "I can reconstruct dates, not feelings.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Use the chronology strip as the anchor."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Leave uncertainties marked."
+          }
+        ]
+      },
+      {
+        "id": "vale19-5",
+        "act": 3,
+        "title": "Discuss chronology strip",
+        "prompt": "Selection preceded meeting, meeting preceded transfer, transfer preceded departure.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "The clock was meant to measure an interval, not govern a life. Selection preceded meeting, meeting preceded transfer, transfer preceded departure."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A reading can be precise and still be wrong."
+          }
+        ]
+      },
+      {
+        "id": "vale19-6",
+        "act": 3,
+        "title": "Discuss transfer receipt",
+        "prompt": "Ward 05 transferred records, not bodies, to the archive before departure.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "The clock was meant to measure an interval, not govern a life. Ward 05 transferred records, not bodies, to the archive before departure."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A reading can be precise and still be wrong."
+          }
+        ]
+      },
+      {
+        "id": "vale19-7",
+        "act": 4,
+        "title": "Discuss false witness statement",
+        "prompt": "A visitor claiming to be Rowan says seat 09. His genuine ticket assigned seat 13.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "The clock was meant to measure an interval, not govern a life. A visitor claiming to be Rowan says seat 09. His genuine ticket assigned seat 13."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A reading can be precise and still be wrong."
+          }
+        ]
+      },
+      {
+        "id": "vale19-8",
+        "act": 4,
+        "title": "Discuss verified seat record",
+        "prompt": "Rowan’s original reservation assigns seat 13; the independent carbon confirms it.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "The clock was meant to measure an interval, not govern a life. Rowan’s original reservation assigns seat 13; the independent carbon confirms it."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A reading can be precise and still be wrong."
+          }
+        ]
+      },
+      {
+        "id": "vale19-9",
+        "act": 4,
+        "title": "Discuss duplicate archive inventory",
+        "prompt": "The original seal and carbon are stored in a locked backup drawer.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "The clock was meant to measure an interval, not govern a life. The original seal and carbon are stored in a locked backup drawer."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "A reading can be precise and still be wrong."
+          }
+        ]
+      }
+    ],
+    "lena19": [
+      {
+        "id": "lena19-0",
+        "act": 0,
+        "title": "The photograph",
+        "prompt": "I remember the woman’s badge, not her name.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The badge register may identify her."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Please do not say she is my mother without proof."
+          }
+        ]
+      },
+      {
+        "id": "lena19-1",
+        "act": 1,
+        "title": "The drawing",
+        "prompt": "There were two adults outside the gate.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "I drew what I saw, not what I was told."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The photograph might explain the second figure."
+          }
+        ]
+      },
+      {
+        "id": "lena19-2",
+        "act": 2,
+        "title": "The bell",
+        "prompt": "I heard a knock before the bell.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The other voice remembers the order backwards."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I am not sure which day it was."
+          }
+        ]
+      },
+      {
+        "id": "lena19-3",
+        "act": 3,
+        "title": "My name",
+        "prompt": "I want my name to stay mine.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Keep the file safe, but ask before showing it."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I do not want to become a number again."
+          }
+        ]
+      },
+      {
+        "id": "lena19-4",
+        "act": 4,
+        "title": "The false voice",
+        "prompt": "It calls me by the right name but never waits for an answer.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "That is how I know something is wrong."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Do not follow it into the dark."
+          }
+        ]
+      },
+      {
+        "id": "lena19-5",
+        "act": 4,
+        "title": "Discuss erasure notice",
+        "prompt": "An unsigned instruction orders destruction of the only original, leaving no backup.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I remember the badge because it shone in the rain. An unsigned instruction orders destruction of the only original, leaving no backup."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Names are easier to lose than faces."
+          }
+        ]
+      },
+      {
+        "id": "lena19-6",
+        "act": 4,
+        "title": "Discuss witness voice transcript",
+        "prompt": "The authentic voice remembers a promise, not the departure time.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I remember the badge because it shone in the rain. The authentic voice remembers a promise, not the departure time."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Names are easier to lose than faces."
+          }
+        ]
+      },
+      {
+        "id": "lena19-7",
+        "act": 4,
+        "title": "Discuss impostor transcript",
+        "prompt": "The false witness repeats the departure time but cannot identify the promise.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I remember the badge because it shone in the rain. The false witness repeats the departure time but cannot identify the promise."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Names are easier to lose than faces."
+          }
+        ]
+      },
+      {
+        "id": "lena19-8",
+        "act": 4,
+        "title": "Discuss vault safety notice",
+        "prompt": "Before opening the vault, engage isolation and grounding; keep the alarm feed off.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I remember the badge because it shone in the rain. Before opening the vault, engage isolation and grounding; keep the alarm feed off."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Names are easier to lose than faces."
+          }
+        ]
+      },
+      {
+        "id": "lena19-9",
+        "act": 4,
+        "title": "Discuss vault inventory",
+        "prompt": "The keeper guards the unaltered manifest, its seal and the independent carbon.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I remember the badge because it shone in the rain. The keeper guards the unaltered manifest, its seal and the independent carbon."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Names are easier to lose than faces."
+          }
+        ]
+      }
+    ],
+    "vane19": [
+      {
+        "id": "vane19-0",
+        "act": 0,
+        "title": "Limited consent",
+        "prompt": "The draft permitted suppression of one meeting memory.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The revised scope is not what I signed."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "I should have kept a second original."
+          }
+        ]
+      },
+      {
+        "id": "vane19-1",
+        "act": 1,
+        "title": "The transfer",
+        "prompt": "I transferred records to the archive.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "The receipt names the transfer, not a patient discharge."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The railway made a new meaning from my words."
+          }
+        ]
+      },
+      {
+        "id": "vane19-2",
+        "act": 2,
+        "title": "Rowan’s role",
+        "prompt": "He witnessed the agreement.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "His signature belongs on the carbon."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "That is not consent on behalf of others."
+          }
+        ]
+      },
+      {
+        "id": "vane19-3",
+        "act": 3,
+        "title": "My responsibility",
+        "prompt": "I participated in the procedure.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "I cannot excuse it with a missing record."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Find the scope before deciding my motives."
+          }
+        ]
+      },
+      {
+        "id": "vane19-4",
+        "act": 4,
+        "title": "Memory evidence",
+        "prompt": "The resonance trace repeats two voices.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "It supports the meeting, not the full identity."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "A memory needs corroboration."
+          }
+        ]
+      },
+      {
+        "id": "vane19-5",
+        "act": 5,
+        "title": "Discuss original manifest",
+        "prompt": "The original manifest shows every referral came through a single witness list.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I signed a limited procedure. I never authorised the removal of other people. The original manifest shows every referral came through a single witness list."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Compare the scope line with the original carbon."
+          }
+        ]
+      },
+      {
+        "id": "vane19-6",
+        "act": 5,
+        "title": "Discuss authorization sheet",
+        "prompt": "The signature resembles Passenger 07’s specimen, but the scope line was replaced.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I signed a limited procedure. I never authorised the removal of other people. The signature resembles Passenger 07’s specimen, but the scope line was replaced."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Compare the scope line with the original carbon."
+          }
+        ]
+      },
+      {
+        "id": "vane19-7",
+        "act": 5,
+        "title": "Discuss unaltered scope carbon",
+        "prompt": "The original scope permits forgetting the meeting only. It forbids erasing other people.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I signed a limited procedure. I never authorised the removal of other people. The original scope permits forgetting the meeting only. It forbids erasing other people."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Compare the scope line with the original carbon."
+          }
+        ]
+      },
+      {
+        "id": "vane19-8",
+        "act": 5,
+        "title": "Discuss witness certification",
+        "prompt": "The second signature belongs to Rowan; he witnessed the limited consent.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I signed a limited procedure. I never authorised the removal of other people. The second signature belongs to Rowan; he witnessed the limited consent."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Compare the scope line with the original carbon."
+          }
+        ]
+      },
+      {
+        "id": "vane19-9",
+        "act": 5,
+        "title": "Discuss final sealed instruction",
+        "prompt": "The final instruction says “Do not remember them.” Its reverse reads “until the names are safe.”",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I signed a limited procedure. I never authorised the removal of other people. The final instruction says “Do not remember them.” Its reverse reads “until the names are safe.”"
+          },
+          {
+            "label": "Question its reliability",
+            "text": "Compare the scope line with the original carbon."
+          }
+        ]
+      }
+    ],
+    "evelyn19": [
+      {
+        "id": "evelyn19-0",
+        "act": 0,
+        "title": "The preserved copy",
+        "prompt": "The mirror kept the witness list when the registry changed.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Bring the copy back to compare the seal."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "A reflection is evidence, not a verdict."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-1",
+        "act": 1,
+        "title": "The other identity",
+        "prompt": "The reflection has the same face and a different history.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Do not confuse resemblance with agreement."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Compare the independent date and signature."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-2",
+        "act": 2,
+        "title": "A hidden corridor",
+        "prompt": "Some passages exist only before the archive was sealed.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Use the temporal record, not a guess."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "The ordinary route remains safe."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-3",
+        "act": 3,
+        "title": "The keeper",
+        "prompt": "It protects the original, even when the original is disputed.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Authenticate the carbon before confronting it."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "Do not destroy a record to win an argument."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-4",
+        "act": 4,
+        "title": "The last instruction",
+        "prompt": "The reverse of the note changes its meaning.",
+        "options": [
+          {
+            "label": "Seek corroboration",
+            "text": "Read the complete instruction before you judge."
+          },
+          {
+            "label": "Respect the uncertainty",
+            "text": "It leaves the motivation unresolved."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-5",
+        "act": 5,
+        "title": "Discuss preservation memorandum",
+        "prompt": "The archive offers three choices: preserve privately, publish names, or challenge the authorization.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I saved a copy on the other side of the glass. The archive offers three choices: preserve privately, publish names, or challenge the authorization."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "The mirror remembers the mark, not the intention."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-6",
+        "act": 5,
+        "title": "Discuss seal restoration plan",
+        "prompt": "Restore the original, authenticate its carbon, secure the witness list, then close the vault.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I saved a copy on the other side of the glass. Restore the original, authenticate its carbon, secure the witness list, then close the vault."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "The mirror remembers the mark, not the intention."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-7",
+        "act": 5,
+        "title": "Discuss original approval stamp",
+        "prompt": "The approval stamp matches Ward 05’s transfer receipt, but not the revised authorization.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I saved a copy on the other side of the glass. The approval stamp matches Ward 05’s transfer receipt, but not the revised authorization."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "The mirror remembers the mark, not the intention."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-8",
+        "act": 0,
+        "title": "Discuss hidden manifest",
+        "prompt": "The loose ledger lists Rowan, Mara, Vale and Lena as selected referrals, not ticket purchasers.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I saved a copy on the other side of the glass. The loose ledger lists Rowan, Mara, Vale and Lena as selected referrals, not ticket purchasers."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "The mirror remembers the mark, not the intention."
+          }
+        ]
+      },
+      {
+        "id": "evelyn19-9",
+        "act": 0,
+        "title": "Discuss registrar seal rubbing",
+        "prompt": "The original seal bears a locomotive, a key and a crescent, in that order.",
+        "options": [
+          {
+            "label": "Record the evidence",
+            "text": "I saved a copy on the other side of the glass. The original seal bears a locomotive, a key and a crescent, in that order."
+          },
+          {
+            "label": "Question its reliability",
+            "text": "The mirror remembers the mark, not the intention."
+          }
+        ]
+      }
+    ]
+  },
+  "npcs": [
+    {
+      "id": "blackwood19",
+      "name": "Nathaniel Blackwood",
+      "room": 23,
+      "x": 350,
+      "role": "Chief Registrar",
+      "portrait": "blackwood19-portrait.webp"
+    },
+    {
+      "id": "finch19",
+      "name": "Isabelle Finch",
+      "room": 24,
+      "x": 300,
+      "role": "Identity Clerk",
+      "portrait": "finch19-portrait.webp"
+    },
+    {
+      "id": "hargreaves19",
+      "name": "Victor Hargreaves",
+      "room": 23,
+      "x": 1050,
+      "role": "Records Investigator",
+      "portrait": "hargreaves19-portrait.webp"
+    },
+    {
+      "id": "unregistered19",
+      "name": "The Unregistered Passenger",
+      "room": 24,
+      "x": 1000,
+      "role": "Unregistered witness",
+      "portrait": "unregistered19-portrait.webp"
+    },
+    {
+      "id": "rowan19",
+      "name": "Rowan Hale",
+      "room": 23,
+      "x": 520,
+      "role": "Missing passenger",
+      "portrait": "rowan19-portrait.webp"
+    },
+    {
+      "id": "mara19",
+      "name": "Mara Voss",
+      "room": 23,
+      "x": 800,
+      "role": "Investigator",
+      "portrait": "mara19-portrait.webp"
+    },
+    {
+      "id": "vale19",
+      "name": "Elias Vale",
+      "room": 24,
+      "x": 520,
+      "role": "Researcher",
+      "portrait": "vale19-portrait.webp"
+    },
+    {
+      "id": "lena19",
+      "name": "Lena",
+      "room": 24,
+      "x": 730,
+      "role": "Witness",
+      "portrait": "lena19-portrait.webp"
+    },
+    {
+      "id": "vane19",
+      "name": "Dr. Celeste Vane",
+      "room": 25,
+      "x": 300,
+      "role": "Medical supervisor",
+      "portrait": "vane19-portrait.webp"
+    },
+    {
+      "id": "evelyn19",
+      "name": "Evelyn Ashcroft",
+      "room": 25,
+      "x": 650,
+      "role": "Mirror keeper",
+      "portrait": "evelyn19-portrait.webp"
+    }
+  ],
+  "cases": [
+    [
+      "ledger",
+      "selection",
+      "The original passengers were selected referrals, not random ticket buyers.",
+      "passenger07",
+      "blackwood"
+    ],
+    [
+      "rowan-letter",
+      "meeting",
+      "Rowan and Passenger 07 knew one another before departure.",
+      "rowan",
+      "passenger07"
+    ],
+    [
+      "mara",
+      "rowan-report",
+      "Mara investigated the selection before Rowan disappeared.",
+      "mara",
+      "rowan"
+    ],
+    [
+      "vale",
+      "celeste",
+      "Vale’s clock research was connected to Celeste’s observation work.",
+      "vale",
+      "celeste"
+    ],
+    [
+      "lena",
+      "nurse",
+      "Eleanor escorted Lena to the station.",
+      "lena",
+      "eleanor"
+    ],
+    [
+      "photo-left",
+      "photo-right",
+      "The original image places Rowan alongside Passenger 07.",
+      "rowan",
+      "passenger07"
+    ],
+    [
+      "signature",
+      "forgery",
+      "The revised signature differs from the original specimen.",
+      "passenger07",
+      "finch"
+    ],
+    [
+      "ticket",
+      "counterfoil",
+      "The unregistered witness held ticket 0713 without an assigned passenger identity.",
+      "unregistered",
+      "finch"
+    ],
+    [
+      "register",
+      "amendment",
+      "Passenger 07’s witness status was changed after the transfer.",
+      "passenger07",
+      "celeste"
+    ],
+    [
+      "ward",
+      "resonance",
+      "The identity memory corroborates the original intake meeting.",
+      "passenger07",
+      "celeste"
+    ],
+    [
+      "evelyn",
+      "copy",
+      "Independent witness copies survived deliberate alteration.",
+      "evelyn",
+      "rowan"
+    ],
+    [
+      "authorization",
+      "scope",
+      "The altered authorization exceeds the original limited consent.",
+      "passenger07",
+      "finch"
+    ]
+  ],
+  "mysteries": [
+    [
+      "Rowan’s Forgotten Family",
+      "c19-family"
+    ],
+    [
+      "Mara’s First Investigation",
+      "c19-first-report"
+    ],
+    [
+      "Vale’s Confidential Research",
+      "c19-research"
+    ],
+    [
+      "Lena’s Missing Photograph",
+      "c19-child-photo"
+    ],
+    [
+      "Celeste’s Private Correspondence",
+      "c19-private"
+    ],
+    [
+      "The Registrar’s Duplicate",
+      "c19-carbon"
+    ],
+    [
+      "The Passenger Without a Name",
+      "c19-nameless-letter"
+    ],
+    [
+      "The Ticket Never Purchased",
+      "c19-invoice"
+    ],
+    [
+      "The Letter from Passenger 07",
+      "c19-personal"
+    ],
+    [
+      "The Names Beneath the Ink",
+      "c19-ink"
+    ]
+  ],
+  "profiles": [
+    [
+      "passenger07",
+      "Passenger 07",
+      "Witness / current traveller"
+    ],
+    [
+      "rowan",
+      "Rowan Hale",
+      "Missing passenger"
+    ],
+    [
+      "mara",
+      "Mara Voss",
+      "Investigator"
+    ],
+    [
+      "vale",
+      "Elias Vale",
+      "Researcher"
+    ],
+    [
+      "lena",
+      "Lena",
+      "Witness"
+    ],
+    [
+      "celeste",
+      "Dr. Celeste Vane",
+      "Medical supervisor"
+    ],
+    [
+      "evelyn",
+      "Evelyn Ashcroft",
+      "Mirror keeper"
+    ],
+    [
+      "eleanor",
+      "Eleanor Whitlock",
+      "Head nurse"
+    ],
+    [
+      "bell",
+      "Augustus Bell",
+      "Stationmaster"
+    ],
+    [
+      "blackwood",
+      "Nathaniel Blackwood",
+      "Registrar"
+    ],
+    [
+      "finch",
+      "Isabelle Finch",
+      "Identity clerk"
+    ],
+    [
+      "hargreaves",
+      "Victor Hargreaves",
+      "Records investigator"
+    ],
+    [
+      "unregistered",
+      "Unregistered Passenger",
+      "Witness"
+    ],
+    [
+      "conductor",
+      "The Conductor",
+      "Railway official"
+    ],
+    [
+      "arthur",
+      "Arthur Whitmore",
+      "Steward"
+    ],
+    [
+      "elena",
+      "Elena Cross",
+      "Journalist"
+    ],
+    [
+      "silas",
+      "Silas Ward",
+      "Traveller"
+    ],
+    [
+      "edmund",
+      "Edmund Graves",
+      "Engineer"
+    ],
+    [
+      "beatrice",
+      "Beatrice Holloway",
+      "Archivist"
+    ],
+    [
+      "thomas",
+      "Thomas Reed",
+      "Apprentice"
+    ],
+    [
+      "adrian",
+      "Adrian Locke",
+      "Witness"
+    ],
+    [
+      "ashford",
+      "Samuel Ashford",
+      "Surgeon"
+    ],
+    [
+      "clara",
+      "Clara Bennett",
+      "Archivist"
+    ],
+    [
+      "patient",
+      "Unidentified Patient",
+      "Patient"
+    ],
+    [
+      "thorne",
+      "Margaret Thorne",
+      "Timekeeper"
+    ],
+    [
+      "mercer",
+      "Julian Mercer",
+      "Traveller"
+    ],
+    [
+      "crowe",
+      "Vivienne Crowe",
+      "Ticket inspector"
+    ]
+  ],
+  "puzzles": [
+    {
+      "id": "c19-manifest",
+      "title": "The Hidden Manifest",
+      "chapter": 7,
+      "station": "c19-archive",
+      "type": "order",
+      "labels": [
+        "Crescent",
+        "Locomotive",
+        "Key"
+      ],
+      "start": [
+        0,
+        1,
+        2
+      ],
+      "solutions": [
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "clue": "The seal rubbing shows locomotive, key, crescent.",
+      "reward": "Authenticated mechanism: The Hidden Manifest",
+      "requires": [],
+      "realms": []
+    },
+    {
+      "id": "c19-lock",
+      "title": "The Registrar’s Lock",
+      "chapter": 7,
+      "station": "c19-archive",
+      "type": "dial",
+      "labels": [
+        "Shelf",
+        "Drawer",
+        "Folio"
+      ],
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "solutions": [
+        [
+          4,
+          0,
+          7
+        ]
+      ],
+      "clue": "Index slip: shelf 4, drawer 0, folio 7.",
+      "reward": "Authenticated mechanism: The Registrar’s Lock",
+      "requires": [
+        "c19-manifest"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-alias",
+      "title": "A Name Written Twice",
+      "chapter": 7,
+      "station": "c19-archive",
+      "type": "connect",
+      "labels": [
+        "R. Hale",
+        "P07",
+        "Witness 0713"
+      ],
+      "start": [
+        -1,
+        -1,
+        -1
+      ],
+      "solutions": [
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "clue": "Alias index: R. Hale is Rowan; P07 is Passenger 07; 0713 is the unregistered witness.",
+      "reward": "Authenticated mechanism: A Name Written Twice",
+      "requires": [
+        "c19-lock"
+      ],
+      "realms": [],
+      "targets": [
+        "Passenger 07",
+        "Rowan",
+        "Unregistered"
+      ]
+    },
+    {
+      "id": "c19-photo",
+      "title": "The Missing Photograph",
+      "chapter": 7,
+      "station": "c19-archive",
+      "type": "order",
+      "labels": [
+        "Seal",
+        "Portrait",
+        "Date"
+      ],
+      "start": [
+        0,
+        1,
+        2
+      ],
+      "solutions": [
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "clue": "Camera slip: portrait, date, seal.",
+      "reward": "Authenticated mechanism: The Missing Photograph",
+      "requires": [
+        "c19-alias"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-signature",
+      "title": "The Altered Signature",
+      "chapter": 7,
+      "station": "c19-archive",
+      "type": "toggle",
+      "labels": [
+        "Open loop",
+        "Double underline",
+        "Left terminal",
+        "Closed loop"
+      ],
+      "start": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "solutions": [
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "clue": "Specimen: open loop, double underline, left terminal; reject closed loop.",
+      "reward": "Authenticated mechanism: The Altered Signature",
+      "requires": [
+        "c19-photo"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-ticket",
+      "title": "The Unregistered Ticket",
+      "chapter": 7,
+      "station": "c19-archive",
+      "type": "dial",
+      "labels": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "start": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "solutions": [
+        [
+          0,
+          7,
+          1,
+          3
+        ]
+      ],
+      "clue": "Counterfoil serial 0713.",
+      "reward": "Authenticated mechanism: The Unregistered Ticket",
+      "requires": [
+        "c19-signature"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-registration",
+      "title": "The Original Registration",
+      "chapter": 7,
+      "station": "c19-office",
+      "type": "connect",
+      "labels": [
+        "Original",
+        "Amended",
+        "Blank ticket"
+      ],
+      "start": [
+        -1,
+        -1,
+        -1
+      ],
+      "solutions": [
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "clue": "Original witness; amended passenger; blank ticket unnamed.",
+      "reward": "Authenticated mechanism: The Original Registration",
+      "requires": [
+        "c19-ticket"
+      ],
+      "realms": [],
+      "targets": [
+        "Unnamed",
+        "Witness",
+        "Passenger"
+      ]
+    },
+    {
+      "id": "c19-family",
+      "title": "A Family Before Midnight",
+      "chapter": 7,
+      "station": "c19-office",
+      "type": "connect",
+      "labels": [
+        "Rowan",
+        "Lena",
+        "Vale"
+      ],
+      "start": [
+        -1,
+        -1,
+        -1
+      ],
+      "solutions": [
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "clue": "Rowan knew Passenger 07; Eleanor escorted Lena; Vale loaned Celeste the clock.",
+      "reward": "Authenticated mechanism: A Family Before Midnight",
+      "requires": [
+        "c19-registration"
+      ],
+      "realms": [],
+      "targets": [
+        "Eleanor",
+        "Celeste",
+        "Passenger 07"
+      ]
+    },
+    {
+      "id": "c19-testimony",
+      "title": "The Witness Who Lied",
+      "chapter": 7,
+      "station": "c19-office",
+      "type": "toggle",
+      "labels": [
+        "Seat 13",
+        "Seat 09",
+        "Original carbon",
+        "False witness"
+      ],
+      "start": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "solutions": [
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "clue": "Use seat 13 and original carbon; reject seat 09 and false witness.",
+      "reward": "Authenticated mechanism: The Witness Who Lied",
+      "requires": [
+        "c19-family"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-history",
+      "title": "The Rewritten History",
+      "chapter": 7,
+      "station": "c19-office",
+      "type": "order",
+      "labels": [
+        "Transfer",
+        "Departure",
+        "Selection",
+        "Meeting"
+      ],
+      "start": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "solutions": [
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "clue": "Chronology strip: selection, meeting, transfer, departure.",
+      "reward": "Authenticated mechanism: The Rewritten History",
+      "requires": [
+        "c19-testimony"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-ward",
+      "title": "Ward 05 Patient Connections",
+      "chapter": 7,
+      "station": "c19-office",
+      "type": "connect",
+      "labels": [
+        "Observation",
+        "Resonance",
+        "Copy"
+      ],
+      "start": [
+        -1,
+        -1,
+        -1
+      ],
+      "solutions": [
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "clue": "Observation is meeting; resonance is voices; copy is independent carbon.",
+      "reward": "Authenticated mechanism: Ward 05 Patient Connections",
+      "requires": [
+        "c19-history"
+      ],
+      "realms": [],
+      "targets": [
+        "Voices",
+        "Carbon",
+        "Meeting"
+      ]
+    },
+    {
+      "id": "c19-agreement",
+      "title": "The Forgotten Agreement",
+      "chapter": 7,
+      "station": "c19-office",
+      "type": "toggle",
+      "labels": [
+        "Preserve list",
+        "Erase all names",
+        "Limited consent"
+      ],
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "solutions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "clue": "Agreement preserves the list; consent is limited; no erasure of all names.",
+      "reward": "Authenticated mechanism: The Forgotten Agreement",
+      "requires": [
+        "c19-ward"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-erased",
+      "title": "The Erased Archive",
+      "chapter": 7,
+      "station": "c19-vault",
+      "type": "toggle",
+      "labels": [
+        "Original seal",
+        "Backup carbon",
+        "Destroy original"
+      ],
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "solutions": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "clue": "Preserve original seal and backup carbon; reject destruction.",
+      "reward": "Authenticated mechanism: The Erased Archive",
+      "requires": [
+        "c19-agreement"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-nameless",
+      "title": "The Nameless Record",
+      "chapter": 7,
+      "station": "c19-vault",
+      "type": "order",
+      "labels": [
+        "Compare voice",
+        "Confirm identity",
+        "Inspect ticket"
+      ],
+      "start": [
+        0,
+        1,
+        2
+      ],
+      "solutions": [
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "clue": "Inspect ticket, compare voice, then confirm identity.",
+      "reward": "Authenticated mechanism: The Nameless Record",
+      "requires": [
+        "c19-erased"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-vault",
+      "title": "The Sealed Vault",
+      "chapter": 7,
+      "station": "c19-vault",
+      "type": "toggle",
+      "labels": [
+        "Isolation",
+        "Alarm feed",
+        "Grounding"
+      ],
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "solutions": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "clue": "Vault notice: isolation and grounding on; alarm feed off.",
+      "reward": "Authenticated mechanism: The Sealed Vault",
+      "requires": [
+        "c19-nameless"
+      ],
+      "realms": []
+    },
+    {
+      "id": "c19-impostor",
+      "title": "The Passenger Who Wasn’t There",
+      "chapter": 7,
+      "station": "c19-vault",
+      "type": "connect",
+      "labels": [
+        "Authentic voice",
+        "Impostor",
+        "True seat"
+      ],
+      "start": [
+        -1,
+        -1,
+        -1
+      ],
+      "solutions": [
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "clue": "Authentic voice recalls promise; impostor repeats time; true seat is 13.",
+      "reward": "Authenticated mechanism: The Passenger Who Wasn’t There",
+      "requires": [
+        "c19-vault"
+      ],
+      "realms": [],
+      "targets": [
+        "13",
+        "Promise",
+        "Time"
+      ]
+    },
+    {
+      "id": "c19-network",
+      "title": "The Original Passenger Network",
+      "chapter": 7,
+      "station": "c19-vault",
+      "type": "connect",
+      "labels": [
+        "Rowan",
+        "Mara",
+        "Vale",
+        "Lena"
+      ],
+      "start": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "solutions": [
+        [
+          1,
+          2,
+          3,
+          0
+        ]
+      ],
+      "clue": "Rowan—Passenger 07; Mara—Rowan; Vale—Celeste; Lena—Eleanor.",
+      "reward": "Authenticated mechanism: The Original Passenger Network",
+      "requires": [
+        "c19-impostor"
+      ],
+      "realms": [],
+      "targets": [
+        "Eleanor",
+        "Passenger 07",
+        "Rowan",
+        "Celeste"
+      ]
+    },
+    {
+      "id": "c19-signature-final",
+      "title": "Passenger 07’s Signature",
+      "chapter": 7,
+      "station": "c19-vault",
+      "type": "order",
+      "labels": [
+        "Close vault",
+        "Authenticate carbon",
+        "Restore original",
+        "Secure witness list"
+      ],
+      "start": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "solutions": [
+        [
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "clue": "Restoration plan: restore original, authenticate carbon, secure witness list, close vault.",
+      "reward": "Authenticated mechanism: Passenger 07’s Signature",
+      "requires": [
+        "c19-network"
+      ],
+      "realms": []
+    }
+  ],
+  "ranges": [
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      16,
+      18
+    ]
+  ]
+}

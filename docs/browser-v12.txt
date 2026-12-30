@@ -1,0 +1,4 @@
+Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:4212/game.html
+Call log:
+  - navigating to "http://127.0.0.1:4212/game.html", waiting until "domcontentloaded"
+

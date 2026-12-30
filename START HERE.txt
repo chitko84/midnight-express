@@ -1,0 +1,20 @@
+MIDNIGHT EXPRESS  -  Version 26
+
+PLAY ON WINDOWS
+1. Install Node.js 18 or newer from https://nodejs.org/ if you don't have it.
+2. Right-click the ZIP, choose Extract All, and open the Midnight_Express folder.
+3. Double-click START WINDOWS.bat and leave the black window open.
+4. If the browser doesn't open by itself, go to http://localhost:4173/
+
+On macOS or Linux, run: node server.mjs
+
+CONTROLS
+A / D or arrows  Move          Shift  Run         C    Crouch
+E                Interact      F      Light       H    Hold breath
+I                Suitcase      J      Journal     Esc  Pause and save
+
+At Blackwater, walk right to the station ledger and press E.
+
+YOUR OLD SAVES
+They still work. Close any older copy of the game, then open this one in the
+same browser at the same address. Export a backup first from Saves in the menu.

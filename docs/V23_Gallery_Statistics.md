@@ -1,0 +1,7 @@
+# Midnight Express V23 — Gallery and statistics
+
+Main menu and in-game completion access the lifetime collection. Locked endings and hidden achievements mask titles/conditions until unlocked. Ending replay displays the selected saved outcome record, four cinematic panels and seven epilogues; it does not change the campaign or unlock an undiscovered ending. The achievement list supports category filtering and search. Gallery art is tied to earned endings; music playback uses bundled MP3s. 
+
+`report23` returns ten rows with completion, tracked active time, legacy chapter time (separate), solved puzzle count, attempts, hints, evidence, deductions, optional findings, encounters, decision, visited rooms, realities and eras. Some old chapter schemas omit fields: unknown timing and per-chapter location tracking are null, not invented. Existing legacy timers are not certified as active time. New timing samples only when gameplay is visible, unpaused and within 90 seconds of activity; this heuristic does not precisely distinguish thinking time and is not independently human-validated. Ending modal playtime is not fully covered. Journey totals aggregate tracked chapter values and lifetime totals aggregate recorded journeys. Partial old journeys do not represent complete historical playtime.
+
+The lifetime profile includes journeys, ending snapshots, achievement timestamps, facts, mode completions, discoveries, visited rooms/realities/eras, puzzles, art and outfits. Gallery controller navigation and physical mobile devices remain unverified.
